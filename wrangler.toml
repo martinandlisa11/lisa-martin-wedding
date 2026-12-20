@@ -5,5 +5,5 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "martin-lisa-rsvps"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "62d58f93-7514-44a5-9858-e37485d710e7"
 migrations_dir = "migrations"
