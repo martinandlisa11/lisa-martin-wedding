@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Martin & Lisa — 8 octobre 2027, Paris" />
+    <meta property="og:description" content="Nous avons hâte de célébrer ce jour avec vous." />
+    <meta name="theme-color" content="#f6f1e7" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Mariage Martin &amp; Lisa — 8 octobre 2027, Paris</title>
+    <meta name="description" content="Martin Chalain & Lisa Yang se marient — vendredi 8 octobre 2027 au Ritz Paris, place Vendôme." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>body.page-registry #compte-a-rebours,body.page-registry #jour-j,body.page-registry #dresscode,body.page-registry #histoire,body.page-registry #photos,body.page-registry #rsvp{display:none!important;} body.page-registry main{padding-top:0}</style>
+  </head>
+  <body class="locked page-registry">
+
+    <!-- ======== CHOIX DE LA LANGUE ======== -->
+    <div class="lang-overlay" id="langOverlay" role="dialog" aria-modal="true" aria-label="Choix de la langue · Language selection · 語言選擇">
+      <div class="lang-card">
+        <div class="l-mono">M · L</div>
+        <div class="l-names">Martin &amp; Lisa</div>
+        <p class="l-sub">Choisissez votre langue<br />Choose your language<br />請選擇你嘅語言</p>
+        <div class="lang-choices">
+          <button class="btn btn-gold" id="langFr" type="button">Français</button>
+          <button class="btn btn-outline-light" id="langEn" type="button">English</button>
+          <button class="btn btn-outline-light" id="langYue" type="button">粵語</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======== ENVELOPPE D'OUVERTURE ======== -->
+    <div class="envelope-overlay" id="envelopeOverlay" role="dialog" aria-modal="true" aria-label="Invitation au mariage de Martin et Lisa" data-i18n-aria="envAria">
+      <div class="env-intro">
+        <div class="for" data-i18n="envFor">Vous avez reçu une invitation</div>
+        <h1>Martin &amp; Lisa</h1>
+        <div class="env-guest" id="envGuest" hidden></div>
+      </div>
+      <div class="env-scene">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Ouvrir l'enveloppe" data-i18n-aria="envOpenAria">
+          <div class="env-back"></div>
+          <div class="letter" aria-hidden="true">
+            <div class="l-guest" id="letterGuest" hidden></div>
+            <div class="l-script">Martin &amp; Lisa</div>
+            <div class="l-marry" data-i18n="letterMarry">Se marient</div>
+            <div class="l-date" data-i18n="letterDate">Vendredi 8 octobre 2027</div>
+            <div class="l-place">Ritz Paris</div>
+            <div class="l-rule"></div>
+          </div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+          <div class="env-ribbon" aria-hidden="true"></div>
+          <div class="seal" aria-hidden="true"><small class="seal-top">✦</small><span>M·L</span><small class="seal-bottom">✦</small></div>
+        </div>
+      </div>
+      <div class="env-cta">
+        <button class="btn btn-gold" id="openBtn" type="button" data-i18n="openBtn">Ouvrir l'invitation</button>
+        <div class="env-hint" data-i18n="envHint">Touchez l'enveloppe pour découvrir la date</div>
+      </div>
+    </div>
+
+    <!-- ======== NAVIGATION ======== -->
+    <nav class="nav" aria-label="Navigation du site" data-i18n-aria="navAria">
+      <a class="mono" href="index.html">M <em>&amp;</em> L</a>
+      <ul>
+        <li><a href="index.html#jour-j" data-i18n="navDay">Le jour J</a></li>
+        <li><a href="index.html#dresscode" data-i18n="navDress">Dress code</a></li>
+        <li><a href="histoire.html" data-i18n="navStory">Notre histoire</a></li>
+        <li><a href="galerie.html" data-i18n="navPhotos">Galerie</a></li>
+        <li><a href="liste-mariage.html" data-i18n="navRegistry">Liste de mariage</a></li>
+        <li><a href="index.html#rsvp" data-i18n="navRsvp">Répondre</a></li>
+        <li><span class="lang-switcher" id="langSwitcher" role="group" aria-label="Français / English / 粵語"><button type="button" data-lang="fr" class="active">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="yue">粵語</button></span></li>
+      </ul>
+    </nav>
+
+    <!-- ======== HÉROS / VIDÉO DE FOND ======== -->
+    <header class="hero" id="accueil">
+      <video autoplay muted loop playsinline preload="metadata" poster="assets/images/image-37.webp" aria-hidden="true">
+        <source src="assets/video/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-content">
+        <div class="hero-guest" id="heroGuest" hidden></div>
+        <div class="save" data-i18n="heroSave">Gardez la date</div>
+        <h2>Martin <span class="amp">&amp;</span> Lisa</h2>
+        <div class="hero-date" data-i18n="heroDate">Vendredi 8 octobre 2027</div>
+        <div class="hero-place" data-i18n="heroPlace">Ritz Paris</div>
+      </div>
+      <div class="scroll-cue"><span data-i18n="scrollCue">Défiler</span><span class="cue-line"></span></div>
+    </header>
+
+    <main>
+      <section id="liste-mariage" class="section-soft"><div class="wrap">
+        <div class="kicker">Martin &amp; Lisa · 8 octobre 2027</div>
+        <h3 class="title" data-i18n="giftTitle">Liste de mariage</h3>
+        <p class="lead" data-i18n="giftText">Votre présence est le plus beau des cadeaux. Si vous souhaitez nous gâter, nous avons préparé une liste de mariage.</p>
+        <div class="gift-note gift-panel"><span class="serif" data-i18n="giftTitle">Liste de mariage</span><span data-i18n="giftText">Votre présence est le plus beau des cadeaux. Si vous souhaitez nous gâter, nous avons préparé une liste de mariage.</span><a class="btn btn-ghost" id="registryLink" href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="giftBtn">Découvrir notre liste</a></div>
+      </div></section>
+    </main>
+
+    <footer>
+      <svg width="44" height="54" viewBox="0 0 100 122" fill="none" stroke="#c9a961" stroke-width="3" stroke-linecap="round" aria-hidden="true" style="margin-bottom:12px">
+        <path d="M50 4 V14"/>
+        <path d="M50 14 L57 40"/>
+        <path d="M50 14 L43 40"/>
+        <path d="M40 58 H60"/>
+        <path d="M43 40 C41 62 37 88 28 114"/>
+        <path d="M57 40 C59 62 63 88 72 114"/>
+        <path d="M35 82 H65"/>
+        <path d="M28 114 C36 98 64 98 72 114"/>
+      </svg>
+      <div class="f-script">Martin &amp; Lisa</div>
+      <div class="f-date" data-i18n="fDate">8 octobre 2027 · Paris</div>
+      <p class="f-note" data-i18n="fNote">Nous avons tellement hâte de célébrer ce jour avec vous.</p>
+    </footer>
+
+    <!-- ======== LIGHTBOX ======== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie" data-i18n-aria="lbAria">
+      <img id="lbImg" alt="Photo de Martin et Lisa agrandie" data-i18n-alt="lbImgAlt" />
+      <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Fermer" data-i18n-aria="lbClose">✕</button>
+      <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Photo précédente" data-i18n-aria="lbPrev">‹</button>
+      <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Photo suivante" data-i18n-aria="lbNext">›</button>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

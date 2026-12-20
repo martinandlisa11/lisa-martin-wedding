@@ -11,7 +11,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="css/style.css" />
     <title>Mariage Martin &amp; Lisa — 8 octobre 2027, Paris</title>
-    <meta name="description" content="Martin Chalain & Lisa Yang se marient — vendredi 8 octobre 2027 au Ritz Paris, place Vendôme." />
+    <meta name="description" content="Martin Chalain & Lisa Yang se marient — vendredi 8 octobre 2027 au Ritz Paris." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -47,7 +47,7 @@
             <div class="l-script">Martin &amp; Lisa</div>
             <div class="l-marry" data-i18n="letterMarry">Se marient</div>
             <div class="l-date" data-i18n="letterDate">Vendredi 8 octobre 2027</div>
-            <div class="l-place">Ritz Paris · Place Vendôme</div>
+            <div class="l-place">Ritz Paris</div>
             <div class="l-rule"></div>
           </div>
           <div class="env-front"></div>
@@ -64,15 +64,14 @@
 
     <!-- ======== NAVIGATION ======== -->
     <nav class="nav" aria-label="Navigation du site" data-i18n-aria="navAria">
-      <a class="mono" href="#accueil">M <em>&amp;</em> L</a>
+      <a class="mono" href="index.html">M <em>&amp;</em> L</a>
       <ul>
-        <li><a href="#lieu" data-i18n="navVenue">Le lieu</a></li>
-        <li><a href="#jour-j" data-i18n="navDay">Le jour J</a></li>
-        <li><a href="#dresscode" data-i18n="navDress">Dress code</a></li>
-        <li><a href="#histoire" data-i18n="navStory">Notre histoire</a></li>
-        <li><a href="#photos" data-i18n="navPhotos">Photos</a></li>
-        <li><a href="#infos" data-i18n="navInfos">Infos pratiques</a></li>
-        <li><a href="#rsvp" data-i18n="navRsvp">Répondre</a></li>
+        <li><a href="index.html#jour-j" data-i18n="navDay">Le jour J</a></li>
+        <li><a href="index.html#dresscode" data-i18n="navDress">Dress code</a></li>
+        <li><a href="histoire.html" data-i18n="navStory">Notre histoire</a></li>
+        <li><a href="galerie.html" data-i18n="navPhotos">Galerie</a></li>
+        <li><a href="liste-mariage.html" data-i18n="navRegistry">Liste de mariage</a></li>
+        <li><a href="index.html#rsvp" data-i18n="navRsvp">Répondre</a></li>
         <li><span class="lang-switcher" id="langSwitcher" role="group" aria-label="Français / English / 粵語"><button type="button" data-lang="fr" class="active">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="yue">粵語</button></span></li>
       </ul>
     </nav>
@@ -87,7 +86,7 @@
         <div class="save" data-i18n="heroSave">Gardez la date</div>
         <h2>Martin <span class="amp">&amp;</span> Lisa</h2>
         <div class="hero-date" data-i18n="heroDate">Vendredi 8 octobre 2027</div>
-        <div class="hero-place" data-i18n="heroPlace">Ritz Paris — 15, place Vendôme</div>
+        <div class="hero-place" data-i18n="heroPlace">Ritz Paris</div>
       </div>
       <div class="scroll-cue"><span data-i18n="scrollCue">Défiler</span><span class="cue-line"></span></div>
     </header>
@@ -99,7 +98,7 @@
           <div class="kicker" data-i18n="cdKicker">Plus que quelques instants…</div>
           <h3 class="title" data-i18n="cdTitle">Le compte à rebours</h3>
           <p class="invite-guest" id="inviteGuest" hidden></p>
-          <p class="lead" data-i18n="cdLead">Le vendredi 8 octobre 2027, nous échangerons nos vœux devant nos familles et nos amis, au Ritz Paris. Voici le temps qu'il nous reste à patienter&nbsp;:</p>
+          <p class="lead" data-i18n="cdLead">Le vendredi 8 octobre 2027, nous échangerons nos vœux devant nos familles et nos amis, à Paris. Voici le temps qu'il nous reste à patienter&nbsp;:</p>
           <div class="countdown" id="countdown" role="timer" aria-live="off">
             <div class="cd-box"><div class="cd-num" id="cd-days">—</div><div class="cd-lab" data-i18n="cdDays">Jours</div></div>
             <div class="cd-box"><div class="cd-num" id="cd-hours">—</div><div class="cd-lab" data-i18n="cdHours">Heures</div></div>
@@ -111,62 +110,34 @@
         </div>
       </section>
 
-      <!-- ======== LE LIEU — RITZ PARIS ======== -->
-      <section id="lieu">
-        <div class="wrap">
-          <div class="kicker" data-i18n="venueKicker">Le lieu · Place Vendôme</div>
-          <h3 class="title" data-i18n="venueTitle">Le Ritz Paris</h3>
-          <p class="lead" data-i18n="venueLead">Un écrin légendaire au cœur de Paris : jardins cachés, salons historiques et lumière de la place Vendôme. C'est ici, au 15 place Vendôme, que nous célébrerons toute la journée, de la cérémonie au dîner.</p>
-          <figure class="venue-main reveal">
-            <img src="assets/images/image-35.webp" alt="Le Jardin d'Été du Ritz Paris, terrasse bordée de verdure au cœur de la place Vendôme" data-i18n-alt="altV1" loading="lazy" />
-            <figcaption data-i18n="vCap1">Le Jardin d'Été — la cérémonie, au vert, au cœur de Paris</figcaption>
-          </figure>
-          <div class="venue-duo">
-            <figure class="venue-card reveal">
-              <img src="assets/images/image-34.webp" alt="Le Salon d'Été du Ritz Paris, ses banquettes en velours vert et sa coupole de verre" data-i18n-alt="altV2" loading="lazy" />
-              <figcaption><strong data-i18n="vCap2Title">Salon d'Été</strong><span data-i18n="vCap2">Le cocktail, dans le grand salon lumineux ouvert sur le jardin</span></figcaption>
-            </figure>
-            <figure class="venue-card reveal">
-              <img src="assets/images/image-33.webp" alt="Un salon historique du Ritz Paris, dressé pour un dîner" data-i18n-alt="altV3" loading="lazy" />
-              <figcaption><strong data-i18n="vCap3Title">Salons Marie-Antoinette &amp; Psyché</strong><span data-i18n="vCap3">Le dîner, dans l'un des salons historiques de l'hôtel</span></figcaption>
-            </figure>
-          </div>
-          <div class="venue-strip" aria-hidden="true">
-            <div><div class="vs-num">1898</div><div class="vs-lab" data-i18n="vs1">Fondé par César Ritz</div></div>
-            <div><div class="vs-num">15</div><div class="vs-lab" data-i18n="vs2">Place Vendôme, Paris 1er</div></div>
-            <div><div class="vs-num">17h – 00h</div><div class="vs-lab" data-i18n="vs3">Une journée, un seul lieu</div></div>
-          </div>
-          <div class="orn"><i>✦</i></div>
-        </div>
-      </section>
 
       <!-- ======== LE JOUR J ======== -->
       <section class="section-soft" id="jour-j">
         <div class="wrap">
           <div class="kicker" data-i18n="progKicker">Vendredi 8 octobre 2027 · Paris</div>
           <h3 class="title" data-i18n="progTitle">Le programme du jour J</h3>
-          <p class="lead" data-i18n="progLead">Toute la journée se déroulera au Ritz Paris, place Vendôme, sans changer de lieu : accueil dès 16h30, cérémonie à 17h00 dans le Jardin d'Été, cocktail à 18h00 au Salon d'Été, dîner à 19h30, et fin de soirée à minuit pile.</p>
+          <p class="lead" data-i18n="progLead">Nous vous accueillerons à Paris à partir de 16h30. La cérémonie débutera à 17h00, suivie d'un cocktail à 18h00, du dîner à 19h30 et d'une soirée qui se terminera à minuit. Les espaces exacts seront confirmés ultérieurement.</p>
           <div class="timeline">
             <div class="t-item reveal">
               <div class="t-dot">✦</div>
               <div class="t-when" data-i18n="t1When">17h00 — 17h45 · Cérémonie</div>
-              <h4 data-i18n="t1Title">La cérémonie — Jardin d'Été</h4>
-              <p data-i18n="t1Text">Accueil des invités dès 16h30. À 17h00 précises, c'est dans le Jardin d'Été du Ritz Paris, écrin de verdure au cœur de la place Vendôme, que nous échangerons nos vœux, entourés de tous ceux que nous aimons.</p>
+              <h4 data-i18n="t1Title">La cérémonie</h4>
+              <p data-i18n="t1Text">Accueil des invités dès 16h30. À 17h00, nous échangerons nos vœux, entourés de tous ceux que nous aimons. L'espace exact sera confirmé ultérieurement.</p>
               <img class="t-img" src="assets/images/image-32.webp" alt="Le Jardin d'Été du Ritz Paris, terrasse bordée de verdure" data-i18n-alt="altT1" loading="lazy" />
               <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Ritz+Paris+place+Vend%C3%B4me" target="_blank" rel="noopener" data-i18n="mapLink">Voir le Ritz sur la carte →</a>
             </div>
             <div class="t-item reveal">
               <div class="t-dot">✦</div>
               <div class="t-when" data-i18n="t2When">18h00 — 19h15 · Cocktail</div>
-              <h4 data-i18n="t2Title">Cocktail — Salon d'Été</h4>
-              <p data-i18n="t2Text">Dès 18h00, nous trinquerons au Salon d'Été, le grand salon lumineux du Ritz, ouvert sur le jardin : champagne, photos de groupe et retrouvailles avant le dîner.</p>
+              <h4 data-i18n="t2Title">Cocktail</h4>
+              <p data-i18n="t2Text">Dès 18h00, nous nous retrouverons pour le cocktail : champagne, photos de groupe et retrouvailles avant le dîner. L'espace exact sera confirmé ultérieurement.</p>
               <img class="t-img" src="assets/images/image-31.webp" alt="Le Salon d'Été du Ritz Paris, ses banquettes en velours vert et sa coupole de verre" data-i18n-alt="altT2" loading="lazy" />
             </div>
             <div class="t-item reveal">
               <div class="t-dot">✦</div>
               <div class="t-when" data-i18n="t3When">19h30 — 23h30 · Dîner</div>
-              <h4 data-i18n="t3Title">Dîner — Salon Marie-Antoinette ou Salon Psyché</h4>
-              <p data-i18n="t3Text">À 19h30, le dîner assis sera servi dans l'un des salons historiques du Ritz Paris — le Salon Marie-Antoinette ou le Salon Psyché.</p>
+              <h4 data-i18n="t3Title">Dîner</h4>
+              <p data-i18n="t3Text">À 19h30, nous nous retrouverons autour du dîner. La salle sera confirmée ultérieurement.</p>
               <img class="t-img" src="assets/images/image-30.webp" alt="Un salon historique du Ritz Paris, dressé pour un dîner" data-i18n-alt="altT3" loading="lazy" />
             </div>
             <div class="t-item reveal">
@@ -232,129 +203,6 @@
         </div>
       </section>
 
-      <!-- ======== NOTRE HISTOIRE ======== -->
-      <section id="histoire">
-        <div class="wrap">
-          <div class="kicker" data-i18n="storyKicker">Du Touquet à Paris</div>
-          <h3 class="title" data-i18n="storyTitle">Notre histoire</h3>
-          <p class="lead" data-i18n="storyLead">Une première Saint-Valentin au Touquet, une demande face à la mer, un anniversaire autour de sushis, une soirée pour la recherche, un cours de cuisine, une balade à vélo à Minorque… et bientôt le grand jour à Paris. Voici notre histoire, en images.</p>
-
-          <div class="story-grid reveal">
-            <figure><img src="assets/images/image-29.webp" alt="Lisa enlace tendrement Martin au Touquet, photo argentique" data-i18n-alt="altS1" loading="lazy" /></figure>
-            <div class="txt">
-              <div class="date" data-i18n="s1Date">Le Touquet · Première Saint-Valentin</div>
-              <h4 data-i18n="s1Title">Notre première Saint-Valentin</h4>
-              <p data-i18n="s1Text">C'est au Touquet, lors de notre première Saint-Valentin, que cette photo argentique a été prise : Lisa dans les bras de Martin, un moment tendre et complice, comme un avant-goût de tout ce qui allait suivre.</p>
-            </div>
-          </div>
-
-          <div class="story-grid flip reveal">
-            <div class="txt">
-              <div class="date" data-i18n="s2Date">La demande · Face à la mer</div>
-              <h4 data-i18n="s2Title">« Veux-tu m'épouser ? »</h4>
-              <p data-i18n="s2Text">Deux transats plantés dans le sable, une bouteille au frais… et Martin, un genou à terre, qui tend à Lisa un bouquet de roses rouges avant de lui présenter l'écrin. Lisa, en robe bleue, éclate de rire autant que d'émotion. Elle a dit oui — et tout a commencé.</p>
-            </div>
-            <figure><img class="pos-low" src="assets/images/image-28.webp" alt="Sur la plage, Martin à genoux offre un bouquet de roses rouges à Lisa, en robe bleue, qui éclate de rire" data-i18n-alt="altS2" loading="lazy" /></figure>
-          </div>
-
-          <div class="story-grid reveal">
-            <figure><img src="assets/images/image-27.webp" alt="Gros plan : Martin tient la bague de fiançailles avant de la passer au doigt de Lisa" data-i18n-alt="altS3" loading="lazy" /></figure>
-            <div class="txt">
-              <div class="date" data-i18n="s3Date">Le même jour · La bague au doigt</div>
-              <h4 data-i18n="s3Title">Elle a dit oui</h4>
-              <p data-i18n="s3Text">Quelques instants plus tard, la bague trouvait sa place au doigt de Lisa, avant un premier toast face à l'océan. Depuis ce jour, elle ne quitte plus sa main.</p>
-            </div>
-          </div>
-
-          <div class="story-grid flip reveal">
-            <div class="txt">
-              <div class="date" data-i18n="s4Date">Anniversaire de Martin · Restaurant japonais</div>
-              <h4 data-i18n="s4Title">Des sushis pour son anniversaire</h4>
-              <p data-i18n="s4Text">Pour l'anniversaire de Martin, direction un restaurant japonais : selfie complice, Martin en pleine bouchée et Lisa qui tend son sushi vers l'objectif, tout sourire. Un dîner simple et joyeux, comme on les aime.</p>
-            </div>
-            <figure><img src="assets/images/image-26.webp" alt="Selfie au restaurant japonais : Martin mange un sushi tandis que Lisa tient le sien vers l'objectif, pour l'anniversaire de Martin" data-i18n-alt="altS4" loading="lazy" /></figure>
-          </div>
-
-          <div class="story-grid reveal">
-            <figure><img src="assets/images/image-25.webp" alt="Martin et Lisa posent devant le panneau de l'Alzheimer's Drug Discovery Foundation, sur un tapis violet, lors d'une soirée pour la recherche sur Alzheimer" data-i18n-alt="altS5" loading="lazy" /></figure>
-            <div class="txt">
-              <div class="date" data-i18n="s5Date">Soirée caritative · Recherche sur Alzheimer</div>
-              <h4 data-i18n="s5Title">Une soirée pour la recherche</h4>
-              <p data-i18n="s5Text">Lors d'une soirée dédiée à la recherche sur la maladie d'Alzheimer, nous avons posé devant le panneau de l'Alzheimer's Drug Discovery Foundation, sur le tapis violet : Lisa en robe bleue et Martin en costume clair, heureux de soutenir une cause qui compte.</p>
-            </div>
-          </div>
-
-          <div class="story-grid flip reveal">
-            <div class="txt">
-              <div class="date" data-i18n="s6Date">Cours de cuisine · Derrière les fourneaux</div>
-              <h4 data-i18n="s6Title">Un cours de cuisine à deux</h4>
-              <p data-i18n="s6Text">Tabliers noirs, badges à nos prénoms et grande casserole sur le feu : lors d'un cours de cuisine, Lisa remue la poêle pendant que Martin présente le plat. Une autre façon de partager de bons moments — et de bien manger.</p>
-            </div>
-            <figure><img src="assets/images/image-24.webp" alt="Martin et Lisa en tabliers noirs devant une casserole, lors d'un cours de cuisine" data-i18n-alt="altS6" loading="lazy" /></figure>
-          </div>
-
-          <div class="story-grid reveal">
-            <figure><img src="assets/images/image-23.webp" alt="Martin et Lisa, casques de vélo sur la tête, posent face à la mer au coucher du soleil à Minorque" data-i18n-alt="altS7" loading="lazy" /></figure>
-            <div class="txt">
-              <div class="date" data-i18n="s7Date">Minorque · Balade à vélo</div>
-              <h4 data-i18n="s7Title">Balade à vélo à Minorque</h4>
-              <p data-i18n="s7Text">Casques sur la tête et vélos à la main, nous avons longé la côte de Minorque au coucher du soleil, face à la mer : un selfie doré, les bateaux au loin et la lumière du soir sur les rochers. Un de ces moments simples qui restent gravés.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ======== PHOTOS ======== -->
-      <section id="photos">
-        <div class="wrap">
-          <div class="kicker" data-i18n="galKicker">Galerie</div>
-          <h3 class="title" data-i18n="galTitle">Nos photos</h3>
-          <p class="lead" data-i18n="galLead">De la demande en mariage face à la mer aux moments tendres partagés : les images qui racontent notre histoire. Touchez une photo pour l'agrandir.</p>
-          <div class="gallery" id="gallery">
-            <button type="button" data-full="assets/images/image-22.webp" aria-label="Agrandir la photo : la demande et le bouquet" data-i18n-aria="ariaG1"><img src="assets/images/image-21.webp" alt="Martin à genoux offre le bouquet de roses rouges à Lisa, en robe bleue, tous deux en train de rire" data-i18n-alt="altG1" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-20.webp" aria-label="Agrandir la photo : la demande en mariage" data-i18n-aria="ariaG2"><img src="assets/images/image-19.webp" alt="Martin à genoux sur la plage, écrin à la main, devant Lisa émue" data-i18n-alt="altG2" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-18.webp" aria-label="Agrandir la photo : la bague" data-i18n-aria="ariaG3"><img src="assets/images/image-17.webp" alt="Martin s'apprête à passer la bague au doigt de Lisa" data-i18n-alt="altG3" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-16.webp" aria-label="Agrandir la photo : le toast" data-i18n-aria="ariaG4"><img src="assets/images/image-15.webp" alt="Martin et Lisa trinquent au champagne, la bague de fiançailles au doigt de Lisa" data-i18n-alt="altG4" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-14.webp" aria-label="Agrandir la photo : la course sur la plage" data-i18n-aria="ariaG5"><img src="assets/images/image-13.webp" alt="Lisa, bouquet de roses rouges à la main, court main dans la main avec Martin sur la plage" data-i18n-alt="altG5" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-12.webp" aria-label="Agrandir la photo : les transats face à la mer" data-i18n-aria="ariaG6"><img src="assets/images/image-11.webp" alt="Martin et Lisa trinquent, assis dans des transats face à la mer" data-i18n-alt="altG6" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-10.webp" aria-label="Agrandir la photo : Le Touquet, première Saint-Valentin" data-i18n-aria="ariaG7"><img src="assets/images/image-09.webp" alt="Lisa enlace tendrement Martin au Touquet, lors de leur première Saint-Valentin" data-i18n-alt="altG7" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-08.webp" aria-label="Agrandir la photo : des sushis pour l'anniversaire de Martin" data-i18n-aria="ariaG8"><img src="assets/images/image-07.webp" alt="Au restaurant japonais, Martin mange un sushi et Lisa tient le sien en souriant — l'anniversaire de Martin" data-i18n-alt="altG8" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-06.webp" aria-label="Agrandir la photo : la soirée pour la recherche sur Alzheimer" data-i18n-aria="ariaG9"><img src="assets/images/image-05.webp" alt="Martin et Lisa devant le panneau blanc de l'Alzheimer's Drug Discovery Foundation, sur le tapis violet" data-i18n-alt="altG9" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-04.webp" aria-label="Agrandir la photo : le cours de cuisine" data-i18n-aria="ariaG10"><img src="assets/images/image-03.webp" alt="Martin et Lisa en tabliers noirs, derrière les fourneaux lors d'un cours de cuisine" data-i18n-alt="altG10" loading="lazy" /></button>
-            <button type="button" data-full="assets/images/image-02.webp" aria-label="Agrandir la photo : la balade à vélo à Minorque" data-i18n-aria="ariaG11"><img src="assets/images/image-01.webp" alt="Martin et Lisa en balade à vélo à Minorque, casques sur la tête, au coucher du soleil face à la mer" data-i18n-alt="altG11" loading="lazy" /></button>
-          </div>
-          <p class="gallery-note" data-i18n="galNote">D'autres photos viendront enrichir cette galerie au fil des préparatifs.</p>
-        </div>
-      </section>
-
-      <!-- ======== INFOS PRATIQUES ======== -->
-      <section id="infos">
-        <div class="wrap">
-          <div class="kicker" data-i18n="infosKicker">Tout ce qu'il faut savoir</div>
-          <h3 class="title" data-i18n="infosTitle">Infos pratiques</h3>
-          <div class="infos-grid">
-            <div class="info-card reveal">
-              <div class="ic">✦</div>
-              <h4 data-i18n="i1Title">Quand&nbsp;?</h4>
-              <p data-i18n="i1Text">Vendredi 8 octobre 2027.<br />Cérémonie à 17h au Ritz Paris, soirée jusqu'à minuit.</p>
-            </div>
-            <div class="info-card reveal">
-              <div class="ic">✦</div>
-              <h4 data-i18n="i2Title">Où&nbsp;?</h4>
-              <p data-i18n="i2Text">Ritz Paris,<br />15 place Vendôme, Paris 1<sup>er</sup>.<br />Cérémonie, cocktail et dîner se dérouleront sur place.</p>
-            </div>
-            <div class="info-card reveal">
-              <div class="ic">✦</div>
-              <h4 data-i18n="i3Title">Et ensuite&nbsp;?</h4>
-              <p data-i18n="i3Text">Revenez visiter cette page : plan d'accès, liste de mariage et réponses à vos questions y seront ajoutés au fil des préparatifs.</p>
-            </div>
-          </div>
-          <div class="rsvp">
-            <p data-i18n="infosCalText">Pour ne rien manquer du grand jour, ajoutez dès maintenant la date à votre calendrier&nbsp;:</p>
-            <button class="btn btn-ghost" id="calBtn" type="button" data-i18n="calBtn">Ajouter le 8 octobre 2027 à mon calendrier</button>
-          </div>
-        </div>
-      </section>
 
       <!-- ======== RSVP ======== -->
       <section class="section-soft" id="rsvp">
@@ -405,11 +253,6 @@
             <p id="rsvpResultText" data-i18n="resultText">Nous avons enregistré votre réponse.</p>
           </div>
 
-          <div class="gift-note gift-panel">
-            <span class="serif" data-i18n="giftTitle">Liste de mariage</span>
-            <span data-i18n="giftText">Votre présence est le plus beau des cadeaux. Si vous souhaitez nous gâter, nous avons préparé une liste sur Joy.</span>
-            <a class="btn btn-ghost" id="registryLink" href="#" target="_blank" rel="noopener noreferrer" data-i18n="giftBtn">Découvrir notre liste</a>
-          </div>
         </div>
       </section>
     </main>
