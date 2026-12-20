@@ -6,6 +6,8 @@
         var STR = {
           fr: {
             docTitle: "Mariage Martin & Lisa — 8 octobre 2027, Paris",
+            giftKicker: "Martin & Lisa · 8 octobre 2027",
+            rsvpDeadline: "Merci de nous répondre avant le <strong>1<sup>er</sup> septembre 2027</strong>.",
             guestDear: "Chère",
             copied: "Réponse copiée ✓",
             rsvpHead: "RSVP — Mariage de Martin & Lisa (8 octobre 2027, Paris)",
@@ -23,6 +25,8 @@
           },
           en: {
             docTitle: "Martin & Lisa's Wedding — October 8, 2027, Paris",
+            giftKicker: "Martin & Lisa · October 8, 2027",
+            rsvpDeadline: "Please reply by <strong>September 1, 2027</strong>.",
             guestDear: "Dear",
             copied: "Reply copied ✓",
             rsvpHead: "RSVP — Martin & Lisa's Wedding (October 8, 2027, Paris)",
@@ -222,6 +226,8 @@
           },
           yue: {
             docTitle: "Martin 同 Lisa 嘅婚禮 — 2027年10月8日，巴黎",
+            giftKicker: "Martin 同 Lisa · 2027年10月8日",
+            rsvpDeadline: "請於<strong>2027年9月1日</strong>或之前回覆。",
             guestDear: "親愛的",
             copied: "回覆已複製 ✓",
             rsvpHead: "RSVP — Martin 同 Lisa 嘅婚禮 (2027年10月8日，巴黎)",
@@ -420,7 +426,9 @@
             lbNext: "下一張相"
           }
         };
-        var lang = 'fr';
+        var savedLang = '';
+        try { savedLang = localStorage.getItem('mlWeddingLanguage') || ''; } catch (e) {}
+        var lang = (savedLang && STR[savedLang]) ? savedLang : 'fr';
         var langSwitcher = document.getElementById('langSwitcher');
         /* ----- Secure invitation lookup ----- */
         var guestName = '';
@@ -475,25 +483,41 @@
         var langOverlay = document.getElementById('langOverlay');
         function chooseLang(l){
           setLang(l);
+          try { localStorage.setItem('mlWeddingLanguage', l); } catch (e) {}
           langOverlay.classList.add('gone');
           /* L'enveloppe reste ensuite affichée aussi longtemps que nécessaire :
              elle ne s'ouvre que lorsque l'invité la touche. */
         }
-        document.getElementById('langFr').addEventListener('click', function(){ chooseLang('fr'); });
-        document.getElementById('langEn').addEventListener('click', function(){ chooseLang('en'); });
+        if (savedLang && STR[savedLang]) {
+          setLang(savedLang);
+          if (langOverlay) langOverlay.classList.add('gone');
+        }
+        if (langOverlay) {
+          var langFrBtn = document.getElementById('langFr');
+          var langEnBtn = document.getElementById('langEn');
+          if (langFrBtn) langFrBtn.addEventListener('click', function(){ chooseLang('fr'); });
+          if (langEnBtn) langEnBtn.addEventListener('click', function(){ chooseLang('en'); });
+        }
         var langYueBtn = document.getElementById('langYue');
         if(langYueBtn) langYueBtn.addEventListener('click', function(){ chooseLang('yue'); });
         if(langSwitcher){
           langSwitcher.querySelectorAll('button').forEach(function(b){
-            b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang')); });
+            b.addEventListener('click', function(){ var nextLang=b.getAttribute('data-lang'); setLang(nextLang); try { localStorage.setItem('mlWeddingLanguage', nextLang); } catch (e) {} });
           });
         }
 
         var overlay = document.getElementById('envelopeOverlay');
         var envelope = document.getElementById('envelope');
         var openBtn = document.getElementById('openBtn');
-        var letterEl = envelope.querySelector('.letter');
-        var hintEl = overlay.querySelector('.env-hint');
+        var letterEl = envelope ? envelope.querySelector('.letter') : null;
+        var hintEl = overlay ? overlay.querySelector('.env-hint') : null;
+        var invitationAlreadyOpened = false;
+        try { invitationAlreadyOpened = sessionStorage.getItem('mlWeddingEnvelopeOpened') === 'yes'; } catch (e) {}
+        if (invitationAlreadyOpened && overlay) {
+          overlay.classList.add('gone');
+          document.body.classList.remove('locked');
+          document.body.classList.add('opened', 'site-revealed');
+        }
         var opened = false;
         var dismissArmed = false;
 
@@ -526,6 +550,7 @@
         }
         function dismissEnvelope(){
           if(!dismissArmed) return; dismissArmed = false;
+          try { sessionStorage.setItem('mlWeddingEnvelopeOpened', 'yes'); } catch (e) {}
           window.removeEventListener('wheel', dismissEnvelope);
           window.removeEventListener('touchmove', dismissEnvelope);
           overlay.removeEventListener('click', dismissEnvelope);
@@ -562,11 +587,13 @@
         function onScrollKey(e){
           if(['ArrowDown','ArrowUp','PageDown','PageUp','End','Home',' '].indexOf(e.key) !== -1) revealSite();
         }
-        openBtn.addEventListener('click', openInvitation);
-        envelope.addEventListener('click', openInvitation);
-        envelope.addEventListener('keydown', function(e){
-          if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openInvitation(); }
-        });
+        if (openBtn && envelope && overlay) {
+          openBtn.addEventListener('click', openInvitation);
+          envelope.addEventListener('click', openInvitation);
+          envelope.addEventListener('keydown', function(e){
+            if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openInvitation(); }
+          });
+        }
         /* ----- Compte à rebours ----- */
         var target = new Date('2027-10-08T00:00:00+02:00').getTime();
         var dEl = document.getElementById('cd-days'),
@@ -593,7 +620,7 @@
           sEl.textContent = pad(s);
           setTimeout(tick, 1000);
         }
-        tick();
+        if (cdWrap && dEl && hEl && mEl && sEl) tick();
 
         /* ----- Ajouter au calendrier (.ics) ----- */
         function downloadIcs(){
@@ -637,12 +664,13 @@
         }
         function hideLb(){ lightbox.classList.remove('show'); lbImg.src = ''; }
         galleryBtns.forEach(function(btn, i){ btn.addEventListener('click', function(){ showLb(i); }); });
-        document.getElementById('lbClose').addEventListener('click', hideLb);
-        document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); showLb(current - 1); });
-        document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); showLb(current + 1); });
-        lightbox.addEventListener('click', function(e){ if(e.target === lightbox) hideLb(); });
+        var lbClose=document.getElementById('lbClose'), lbPrev=document.getElementById('lbPrev'), lbNext=document.getElementById('lbNext');
+        if (lbClose) lbClose.addEventListener('click', hideLb);
+        if (lbPrev) lbPrev.addEventListener('click', function(e){ e.stopPropagation(); showLb(current - 1); });
+        if (lbNext) lbNext.addEventListener('click', function(e){ e.stopPropagation(); showLb(current + 1); });
+        if (lightbox) lightbox.addEventListener('click', function(e){ if(e.target === lightbox) hideLb(); });
         document.addEventListener('keydown', function(e){
-          if(!lightbox.classList.contains('show')) return;
+          if(!lightbox || !lightbox.classList.contains('show')) return;
           if(e.key === 'Escape') hideLb();
           if(e.key === 'ArrowLeft') showLb(current - 1);
           if(e.key === 'ArrowRight') showLb(current + 1);
