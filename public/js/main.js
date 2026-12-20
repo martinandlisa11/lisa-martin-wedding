@@ -33,13 +33,13 @@
             lblNone: "None",
             lblMsg: "Message: ",
             icsSummary: "Martin & Lisa's Wedding",
-            icsLocation: "Ritz Paris, 15 Place Vendôme, Paris",
-            icsDesc: "Wedding of Martin Chalain and Lisa Yang: ceremony at 5:00 p.m. in the Jardin d'Été, drinks in the Salon d'Été, dinner in the Salon Marie-Antoinette or Psyché. Evening ends at midnight.",
+            icsLocation: "Ritz Paris, Paris",
+            icsDesc: "Wedding of Martin Chalain and Lisa Yang: ceremony at 5:00 p.m., drinks at 6:00 p.m., dinner at 7:30 p.m. Exact rooms will be confirmed closer to the date. Evening ends at midnight.",
             navAria: "Site navigation",
             navDay: "The Big Day",
             navStory: "Our Story",
-            navPhotos: "Photos",
-            navInfos: "Good to Know",
+            navPhotos: "Gallery",
+            navRegistry: "Gift Registry",
             navRsvp: "RSVP",
             envAria: "Invitation to Martin and Lisa's wedding",
             envOpenAria: "Open the envelope",
@@ -52,7 +52,7 @@
             openBtnDone: "Discover the site",
             heroSave: "Save the Date",
             heroDate: "Friday, October 8, 2027",
-            heroPlace: "Ritz Paris — 15 Place Vendôme",
+            heroPlace: "Ritz Paris",
             heroDiscover: "Discover the Big Day",
             calHero: "Add to my calendar",
             scrollCue: "Scroll",
@@ -67,7 +67,7 @@
             cdDone: "The big day is here!",
             progKicker: "Friday, October 8, 2027 · Paris",
             progTitle: "The Day's Schedule",
-            progLead: "The whole day will unfold at the Ritz Paris, on Place Vendôme, in one place: guests welcome from 4:30 p.m., ceremony at 5:00 p.m. in the Jardin d'Été, drinks at 6:00 p.m. in the Salon d'Été, dinner at 7:30 p.m., and the evening ends at midnight sharp.",
+            progLead: "We will welcome you in Paris from 4:30 p.m. The ceremony will begin at 5:00 p.m., followed by drinks at 6:00 p.m., dinner at 7:30 p.m. and an evening ending at midnight. The exact rooms will be confirmed closer to the date.",
             navVenue: "The Venue",
             navDress: "Dress Code",
             venueKicker: "The Venue · Place Vendôme",
@@ -232,15 +232,15 @@
             lblNone: "冇",
             lblMsg: "留言：",
             icsSummary: "Martin 同 Lisa 嘅婚禮",
-            icsLocation: "巴黎麗茲酒店，巴黎旺多姆廣場15號",
-            icsDesc: "Martin Chalain 同 Lisa Yang 嘅婚禮：下晝5點喺夏日花園舉行儀式，跟住喺夏日沙龍飲嘢，晚飯喺 Marie-Antoinette 沙龍或者 Psyché 沙龍。去到午夜結束。",
+            icsLocation: "巴黎麗茲酒店，巴黎",
+            icsDesc: "Martin Chalain 同 Lisa Yang 嘅婚禮：下晝5點舉行儀式，6點雞尾酒會，7點半晚飯。具體場地稍後確認，午夜結束。",
             envHintOpen: "向下碌就可以睇網站",
             openBtnDone: "睇下個網站",
             navAria: "網站導覽",
             navDay: "大日子",
             navStory: "我哋嘅故事",
-            navPhotos: "相片",
-            navInfos: "實用資訊",
+            navPhotos: "相片集",
+            navRegistry: "結婚禮物清單",
             navRsvp: "回覆",
             envAria: "Martin 同 Lisa 婚禮邀請",
             envOpenAria: "打開信封",
@@ -251,7 +251,7 @@
             envHint: "撳下個信封就可以睇到日期",
             heroSave: "記低呢個日子",
             heroDate: "2027年10月8日，星期五",
-            heroPlace: "巴黎麗茲酒店 — 旺多姆廣場15號",
+            heroPlace: "巴黎麗茲酒店",
             heroDiscover: "睇下大日子嘅安排",
             calHero: "加落我嘅日曆",
             scrollCue: "向下碌",
@@ -622,7 +622,8 @@
           document.body.removeChild(a);
           setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
         }
-        document.getElementById('calBtn').addEventListener('click', downloadIcs);
+        var calBtn = document.getElementById('calBtn');
+        if (calBtn) calBtn.addEventListener('click', downloadIcs);
 
         /* ----- Lightbox galerie ----- */
         var galleryBtns = Array.prototype.slice.call(document.querySelectorAll('#gallery button'));
