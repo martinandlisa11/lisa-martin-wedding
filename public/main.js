@@ -19,7 +19,7 @@
             lblMsg: "Message : ",
             icsSummary: "Mariage de Martin & Lisa",
             icsLocation: "Ritz Paris, 15 place Vendôme, Paris 1er",
-            icsDesc: "Mariage de Martin Chalain et Lisa Yang : cérémonie à 17h dans le Jardin d'Été, cocktail au Salon d'Été, dîner au Salon Marie-Antoinette ou Psyché. Fin de soirée à minuit.",
+            icsDesc: "Mariage de Martin Chalain et Lisa Yang au Ritz Paris : cérémonie à 17h, cocktail à 18h, dîner à 19h30. Fin de soirée à minuit.",
             envHintOpen: "Faites défiler pour découvrir le site",
             openBtnDone: "Découvrir le site"
           },
@@ -38,7 +38,7 @@
             lblMsg: "Message: ",
             icsSummary: "Martin & Lisa's Wedding",
             icsLocation: "Ritz Paris, Paris",
-            icsDesc: "Wedding of Martin Chalain and Lisa Yang: ceremony at 5:00 p.m., drinks at 6:00 p.m., dinner at 7:30 p.m. Exact rooms will be confirmed closer to the date. Evening ends at midnight.",
+            icsDesc: "Wedding of Martin Chalain and Lisa Yang at the Ritz Paris: ceremony at 5:00 p.m., drinks at 6:00 p.m., dinner at 7:30 p.m. Evening ends at midnight.",
             navAria: "Site navigation",
             navDay: "The Big Day",
             navStory: "Our Story",
@@ -71,36 +71,36 @@
             cdDone: "The big day is here!",
             progKicker: "Friday, October 8, 2027 · Paris",
             progTitle: "The Day's Schedule",
-            progLead: "We will welcome you in Paris from 4:30 p.m. The ceremony will begin at 5:00 p.m., followed by drinks at 6:00 p.m., dinner at 7:30 p.m. and an evening ending at midnight. The exact rooms will be confirmed closer to the date.",
+            progLead: "We will welcome you from 4:30 p.m. The ceremony will begin at 5:00 p.m., followed by drinks at 6:00 p.m. and dinner at 7:30 p.m.",
             navVenue: "The Venue",
             navDress: "Dress Code",
             venueKicker: "The Venue · Place Vendôme",
             venueTitle: "The Ritz Paris",
-            venueLead: "A legendary setting in the heart of Paris: hidden gardens, historic salons and the light of Place Vendôme. It is here, at 15 Place Vendôme, that we will celebrate all day long, from the ceremony to dinner.",
-            vCap1: "The Jardin d'Été — the ceremony, surrounded by greenery in the heart of Paris",
-            altV1: "The Jardin d'Été of the Ritz Paris, a terrace lined with greenery in the heart of Place Vendôme",
-            vCap2Title: "Salon d'Été",
-            vCap2: "Drinks, in the grand light-filled salon opening onto the garden",
-            altV2: "The Salon d'Été of the Ritz Paris, with its green velvet seating and glass dome",
-            vCap3Title: "Salons Marie-Antoinette & Psyché",
-            vCap3: "Dinner, in one of the hotel's historic salons",
-            altV3: "An elegant historic salon of the Ritz Paris, set for dinner",
+            venueLead: "A legendary setting in the heart of Paris. It is here, at the Ritz Paris, that we will celebrate all day long, from the ceremony to dinner.",
+            vCap1: "The ceremony at the Ritz Paris",
+            altV1: "The Ritz Paris",
+            vCap2Title: "Drinks Reception",
+            vCap2: "Drinks at the Ritz Paris",
+            altV2: "The Ritz Paris",
+            vCap3Title: "Dinner",
+            vCap3: "Dinner at the Ritz Paris",
+            altV3: "The Ritz Paris, set for dinner",
             vs1: "Founded by César Ritz",
             vs2: "Place Vendôme, Paris 1st",
             vs3: "One day, one venue",
             t1When: "5:00 – 5:45 p.m. · Ceremony",
-            t1Title: "The Ceremony — Jardin d'Été",
-            t1Text: "Guests are welcome from 4:30 p.m. At 5:00 p.m. sharp, we will exchange our vows in the Jardin d'Été of the Ritz Paris, a green oasis in the heart of Place Vendôme, surrounded by everyone we love.",
-            altT1: "The Jardin d'Été of the Ritz Paris, a terrace lined with greenery",
+            t1Title: "The Ceremony",
+            t1Text: "Guests are welcome from 4:30 p.m. At 5:00 p.m., we will exchange our vows, surrounded by everyone we love.",
+            altT1: "The Ritz Paris",
             mapLink: "See the Ritz on the map →",
             t2When: "6:00 – 7:15 p.m. · Drinks",
-            t2Title: "Drinks Reception — Salon d'Été",
-            t2Text: "From 6:00 p.m., we will raise a glass in the Salon d'Été, the Ritz's grand, light-filled salon opening onto the garden: champagne, group photos and reunions before dinner.",
-            altT2: "The Salon d'Été of the Ritz Paris, with its green velvet seating and glass dome",
+            t2Title: "Drinks Reception",
+            t2Text: "From 6:00 p.m., we will raise a glass together: champagne, group photos and reunions before dinner.",
+            altT2: "The Ritz Paris",
             t3When: "7:30 – 11:30 p.m. · Dinner",
-            t3Title: "Dinner — Salon Marie-Antoinette or Salon Psyché",
-            t3Text: "At 7:30 p.m., a seated dinner will be served in one of the Ritz Paris's historic salons — the Salon Marie-Antoinette or the Salon Psyché.",
-            altT3: "An elegant historic salon of the Ritz Paris, set for dinner",
+            t3Title: "Dinner",
+            t3Text: "At 7:30 p.m., we will gather for dinner.",
+            altT3: "The Ritz Paris, set for dinner",
             t4When: "12:00 a.m. · End of the evening",
             t4Title: "Closing — Midnight",
             t4Text: "The evening will end at midnight, after dessert and a final glass beneath the Ritz's gilding. There will be no dancing party: a gentle close, in the spirit of the day.",
@@ -239,7 +239,7 @@
             lblMsg: "留言：",
             icsSummary: "Martin 同 Lisa 嘅婚禮",
             icsLocation: "巴黎麗茲酒店，巴黎",
-            icsDesc: "Martin Chalain 同 Lisa Yang 嘅婚禮：下晝5點舉行儀式，6點雞尾酒會，7點半晚飯。具體場地稍後確認，午夜結束。",
+            icsDesc: "Martin Chalain 同 Lisa Yang 嘅婚禮，喺巴黎麗茲酒店：下晝5點舉行儀式，6點雞尾酒會，7點半晚飯，午夜結束。",
             envHintOpen: "向下碌就可以睇網站",
             openBtnDone: "睇下個網站",
             navAria: "網站導覽",
@@ -272,36 +272,36 @@
             cdDone: "大日子到啦！",
             progKicker: "2027年10月8日星期五 · 巴黎",
             progTitle: "大日子嘅安排",
-            progLead: "成日都會喺巴黎麗茲酒店，旺多姆廣場嗰度，唔使轉地方：下晝4點半開始入場，5點喺夏日花園舉行儀式，6點喺夏日沙龍飲嘢，7點半食晚飯，去到午夜12點結束。",
+            progLead: "下晝4點半開始入場，5點舉行儀式，6點飲嘢聚會，7點半食晚飯。",
             navVenue: "場地",
             navDress: "衣著要求",
             venueKicker: "場地 · 旺多姆廣場",
             venueTitle: "巴黎麗茲酒店",
-            venueLead: "巴黎市中心一個傳奇嘅地方：隱蔽嘅花園、歷史悠久嘅沙龍，同埋旺多姆廣場嘅光。就係喺旺多姆廣場15號呢度，我哋會由儀式慶祝到晚飯。",
-            vCap1: "夏日花園 — 喺巴黎市中心、俾綠色植物包圍住舉行儀式",
-            altV1: "巴黎麗茲酒店嘅夏日花園，露台周圍種滿綠色植物，喺旺多姆廣場中心",
-            vCap2Title: "夏日沙龍",
-            vCap2: "飲嘢聚會，喺對住花園、好光猛嘅大沙龍入面",
-            altV2: "巴黎麗茲酒店嘅夏日沙龍，有綠色絲絨梳化同玻璃圓頂",
-            vCap3Title: "Marie-Antoinette 沙龍同 Psyché 沙龍",
-            vCap3: "晚飯，喺酒店其中一個歷史沙龍入面",
-            altV3: "巴黎麗茲酒店一個佈置好晒準備食晚飯嘅典雅歷史沙龍",
+            venueLead: "巴黎市中心一個傳奇嘅地方。就係喺巴黎麗茲酒店呢度，我哋會由儀式慶祝到晚飯。",
+            vCap1: "喺巴黎麗茲酒店舉行儀式",
+            altV1: "巴黎麗茲酒店",
+            vCap2Title: "飲嘢聚會",
+            vCap2: "喺巴黎麗茲酒店飲嘢聚會",
+            altV2: "巴黎麗茲酒店",
+            vCap3Title: "晚飯",
+            vCap3: "喺巴黎麗茲酒店食晚飯",
+            altV3: "巴黎麗茲酒店，佈置好晒準備食晚飯",
             vs1: "由 César Ritz 創辦",
             vs2: "巴黎第一區旺多姆廣場",
             vs3: "一日，一個地方",
             t1When: "下晝5點 — 5點45分 · 儀式",
-            t1Title: "儀式 — 夏日花園",
-            t1Text: "賓客可以由下晝4點半開始入場。去到5點正，我哋會喺巴黎麗茲酒店嘅夏日花園交換誓言，呢度係旺多姆廣場中心一個好靚嘅綠色花園，會有晒我哋最鍾意嘅人陪住我哋。",
-            altT1: "巴黎麗茲酒店嘅夏日花園，露台周圍種滿綠色植物",
+            t1Title: "儀式",
+            t1Text: "賓客可以由下晝4點半開始入場。去到5點，我哋會交換誓言，有晒我哋最鍾意嘅人陪住我哋。",
+            altT1: "巴黎麗茲酒店",
             mapLink: "喺地圖上面睇麗茲酒店 →",
             t2When: "下晝6點 — 7點15分 · 飲嘢聚會",
-            t2Title: "聚會 — 夏日沙龍",
-            t2Text: "由6點開始，我哋會去夏日沙龍舉杯慶祝，呢個係麗茲酒店一個好光猛、對住花園嘅大沙龍：飲香檳、影大合照，同朋友敘舊，然後先食晚飯。",
-            altT2: "巴黎麗茲酒店嘅夏日沙龍，有綠色絲絨梳化同玻璃圓頂",
+            t2Title: "聚會",
+            t2Text: "由6點開始，我哋會一齊舉杯慶祝：飲香檳、影大合照，同朋友敘舊，然後先食晚飯。",
+            altT2: "巴黎麗茲酒店",
             t3When: "夜晚7點半 — 11點半 · 晚飯",
-            t3Title: "晚飯 — Marie-Antoinette 沙龍或者 Psyché 沙龍",
-            t3Text: "去到7點半，晚飯會喺巴黎麗茲酒店其中一個歷史沙龍入面食 — Marie-Antoinette 沙龍或者 Psyché 沙龍。",
-            altT3: "巴黎麗茲酒店一個佈置好晒準備食晚飯嘅典雅歷史沙龍",
+            t3Title: "晚飯",
+            t3Text: "去到7點半，我哋會一齊食晚飯。",
+            altT3: "巴黎麗茲酒店，佈置好晒準備食晚飯",
             t4When: "午夜12點 · 完場",
             t4Title: "結束 — 午夜",
             t4Text: "食完甜品、飲埋最後一杯之後，夜晚會喺午夜結束，喺麗茲酒店嘅金色裝飾之下。當晚唔會有跳舞派對：會係一個溫柔嘅結束，同成日嘅氣氛一樣。",
@@ -512,7 +512,7 @@
         var letterEl = envelope ? envelope.querySelector('.letter') : null;
         var hintEl = overlay ? overlay.querySelector('.env-hint') : null;
         var invitationAlreadyOpened = false;
-        try { invitationAlreadyOpened = localStorage.getItem('mlWeddingEnvelopeOpened') === 'yes'; } catch (e) {}
+        try { invitationAlreadyOpened = sessionStorage.getItem('mlWeddingEnvelopeOpened') === 'yes'; } catch (e) {}
         if (invitationAlreadyOpened && overlay) {
           overlay.classList.add('gone');
           document.body.classList.remove('locked');
@@ -550,7 +550,7 @@
         }
         function dismissEnvelope(){
           if(!dismissArmed) return; dismissArmed = false;
-          try { localStorage.setItem('mlWeddingEnvelopeOpened', 'yes'); } catch (e) {}
+          try { sessionStorage.setItem('mlWeddingEnvelopeOpened', 'yes'); } catch (e) {}
           window.removeEventListener('wheel', dismissEnvelope);
           window.removeEventListener('touchmove', dismissEnvelope);
           overlay.removeEventListener('click', dismissEnvelope);
@@ -620,7 +620,7 @@
           sEl.textContent = pad(s);
           setTimeout(tick, 1000);
         }
-        tick();
+        if (cdWrap && dEl && hEl && mEl && sEl) tick();
 
         /* ----- Ajouter au calendrier (.ics) ----- */
         function downloadIcs(){
@@ -664,12 +664,13 @@
         }
         function hideLb(){ lightbox.classList.remove('show'); lbImg.src = ''; }
         galleryBtns.forEach(function(btn, i){ btn.addEventListener('click', function(){ showLb(i); }); });
-        document.getElementById('lbClose').addEventListener('click', hideLb);
-        document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); showLb(current - 1); });
-        document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); showLb(current + 1); });
-        lightbox.addEventListener('click', function(e){ if(e.target === lightbox) hideLb(); });
+        var lbClose=document.getElementById('lbClose'), lbPrev=document.getElementById('lbPrev'), lbNext=document.getElementById('lbNext');
+        if (lbClose) lbClose.addEventListener('click', hideLb);
+        if (lbPrev) lbPrev.addEventListener('click', function(e){ e.stopPropagation(); showLb(current - 1); });
+        if (lbNext) lbNext.addEventListener('click', function(e){ e.stopPropagation(); showLb(current + 1); });
+        if (lightbox) lightbox.addEventListener('click', function(e){ if(e.target === lightbox) hideLb(); });
         document.addEventListener('keydown', function(e){
-          if(!lightbox.classList.contains('show')) return;
+          if(!lightbox || !lightbox.classList.contains('show')) return;
           if(e.key === 'Escape') hideLb();
           if(e.key === 'ArrowLeft') showLb(current - 1);
           if(e.key === 'ArrowRight') showLb(current + 1);
