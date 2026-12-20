@@ -1,0 +1,2 @@
+import {json} from '../_lib/auth.js';
+export async function onRequestGet({request,env}) { const token=new URL(request.url).searchParams.get('token')||''; if(!token||token.length>100) return json({error:'Invalid invitation'},400); const row=await env.DB.prepare('SELECT household_name,max_guests FROM guests WHERE token=?').bind(token).first(); if(!row) return json({error:'Invitation not found'},404); return json({householdName:row.household_name,maxGuests:row.max_guests}); }
