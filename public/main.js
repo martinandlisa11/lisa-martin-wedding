@@ -6,6 +6,8 @@
         var STR = {
           fr: {
             docTitle: "Mariage Martin & Lisa — 8 octobre 2027, Paris",
+            giftKicker: "Martin & Lisa · 8 octobre 2027",
+            rsvpDeadline: "Merci de nous répondre avant le <strong>1<sup>er</sup> septembre 2027</strong>.",
             guestDear: "Chère",
             copied: "Réponse copiée ✓",
             rsvpHead: "RSVP — Mariage de Martin & Lisa (8 octobre 2027, Paris)",
@@ -23,6 +25,8 @@
           },
           en: {
             docTitle: "Martin & Lisa's Wedding — October 8, 2027, Paris",
+            giftKicker: "Martin & Lisa · October 8, 2027",
+            rsvpDeadline: "Please reply by <strong>September 1, 2027</strong>.",
             guestDear: "Dear",
             copied: "Reply copied ✓",
             rsvpHead: "RSVP — Martin & Lisa's Wedding (October 8, 2027, Paris)",
@@ -222,6 +226,8 @@
           },
           yue: {
             docTitle: "Martin 同 Lisa 嘅婚禮 — 2027年10月8日，巴黎",
+            giftKicker: "Martin 同 Lisa · 2027年10月8日",
+            rsvpDeadline: "請於<strong>2027年9月1日</strong>或之前回覆。",
             guestDear: "親愛的",
             copied: "回覆已複製 ✓",
             rsvpHead: "RSVP — Martin 同 Lisa 嘅婚禮 (2027年10月8日，巴黎)",
@@ -482,10 +488,15 @@
           /* L'enveloppe reste ensuite affichée aussi longtemps que nécessaire :
              elle ne s'ouvre que lorsque l'invité la touche. */
         }
+        if (savedLang && STR[savedLang]) {
+          setLang(savedLang);
+          if (langOverlay) langOverlay.classList.add('gone');
+        }
         if (langOverlay) {
-          if (savedLang && STR[savedLang]) { setLang(savedLang); langOverlay.classList.add('gone'); }
-          document.getElementById('langFr').addEventListener('click', function(){ chooseLang('fr'); });
-          document.getElementById('langEn').addEventListener('click', function(){ chooseLang('en'); });
+          var langFrBtn = document.getElementById('langFr');
+          var langEnBtn = document.getElementById('langEn');
+          if (langFrBtn) langFrBtn.addEventListener('click', function(){ chooseLang('fr'); });
+          if (langEnBtn) langEnBtn.addEventListener('click', function(){ chooseLang('en'); });
         }
         var langYueBtn = document.getElementById('langYue');
         if(langYueBtn) langYueBtn.addEventListener('click', function(){ chooseLang('yue'); });
@@ -502,7 +513,6 @@
         var hintEl = overlay ? overlay.querySelector('.env-hint') : null;
         var invitationAlreadyOpened = false;
         try { invitationAlreadyOpened = localStorage.getItem('mlWeddingEnvelopeOpened') === 'yes'; } catch (e) {}
-        if (savedLang && STR[savedLang] && langOverlay) langOverlay.classList.add('gone');
         if (invitationAlreadyOpened && overlay) {
           overlay.classList.add('gone');
           document.body.classList.remove('locked');

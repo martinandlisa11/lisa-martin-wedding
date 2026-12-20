@@ -17,51 +17,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>body.page-gallery #compte-a-rebours,body.page-gallery #jour-j,body.page-gallery #dresscode,body.page-gallery #histoire,body.page-gallery #rsvp{display:none!important;} body.page-gallery main{padding-top:0}</style>
   </head>
-  <body class="locked page-gallery">
-
-    <!-- ======== CHOIX DE LA LANGUE ======== -->
-    <div class="lang-overlay" id="langOverlay" role="dialog" aria-modal="true" aria-label="Choix de la langue · Language selection · 語言選擇">
-      <div class="lang-card">
-        <div class="l-mono">M · L</div>
-        <div class="l-names">Martin &amp; Lisa</div>
-        <p class="l-sub">Choisissez votre langue<br />Choose your language<br />請選擇你嘅語言</p>
-        <div class="lang-choices">
-          <button class="btn btn-gold" id="langFr" type="button">Français</button>
-          <button class="btn btn-outline-light" id="langEn" type="button">English</button>
-          <button class="btn btn-outline-light" id="langYue" type="button">粵語</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- ======== ENVELOPPE D'OUVERTURE ======== -->
-    <div class="envelope-overlay" id="envelopeOverlay" role="dialog" aria-modal="true" aria-label="Invitation au mariage de Martin et Lisa" data-i18n-aria="envAria">
-      <div class="env-intro">
-        <div class="for" data-i18n="envFor">Vous avez reçu une invitation</div>
-        <h1>Martin &amp; Lisa</h1>
-        <div class="env-guest" id="envGuest" hidden></div>
-      </div>
-      <div class="env-scene">
-        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Ouvrir l'enveloppe" data-i18n-aria="envOpenAria">
-          <div class="env-back"></div>
-          <div class="letter" aria-hidden="true">
-            <div class="l-guest" id="letterGuest" hidden></div>
-            <div class="l-script">Martin &amp; Lisa</div>
-            <div class="l-marry" data-i18n="letterMarry">Se marient</div>
-            <div class="l-date" data-i18n="letterDate">Vendredi 8 octobre 2027</div>
-            <div class="l-place">Ritz Paris</div>
-            <div class="l-rule"></div>
-          </div>
-          <div class="env-front"></div>
-          <div class="env-flap"></div>
-          <div class="env-ribbon" aria-hidden="true"></div>
-          <div class="seal" aria-hidden="true"><small class="seal-top">✦</small><span>M·L</span><small class="seal-bottom">✦</small></div>
-        </div>
-      </div>
-      <div class="env-cta">
-        <button class="btn btn-gold" id="openBtn" type="button" data-i18n="openBtn">Ouvrir l'invitation</button>
-        <div class="env-hint" data-i18n="envHint">Touchez l'enveloppe pour découvrir la date</div>
-      </div>
-    </div>
+  <body class="page-gallery">
 
     <!-- ======== NAVIGATION ======== -->
     <nav class="nav" aria-label="Navigation du site" data-i18n-aria="navAria">
@@ -71,7 +27,7 @@
         <li><a href="index.html#dresscode" data-i18n="navDress">Dress code</a></li>
         <li><a href="histoire.html" data-i18n="navStory">Notre histoire</a></li>
         <li><a href="galerie.html" data-i18n="navPhotos">Galerie</a></li>
-        <li><a href="index.html#liste-mariage" data-i18n="navRegistry">Liste de mariage</a></li>
+        <li><a href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="navRegistry">Liste de mariage</a></li>
         <li><a href="index.html#rsvp" data-i18n="navRsvp">Répondre</a></li>
         <li><span class="lang-switcher" id="langSwitcher" role="group" aria-label="Français / English / 粵語"><button type="button" data-lang="fr" class="active">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="yue">粵語</button></span></li>
       </ul>
