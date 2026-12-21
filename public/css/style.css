@@ -338,6 +338,7 @@
       .story-grid figure{margin:0;border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
       .story-grid figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
       .story-grid figure img.pos-low{object-position:center 84%}
+      .story-grid figure img.portrait{aspect-ratio:3/4;object-position:center top}
       .story-grid .txt .date{letter-spacing:.3em;text-transform:uppercase;font-size:.76rem;color:var(--gold);font-weight:500}
       .story-grid .txt h4{font-family:"Cormorant Garamond",serif;font-size:clamp(1.6rem,4.5vw,2.1rem);font-weight:600;margin:.2em 0 .3em;line-height:1.2}
       .story-grid .txt p{color:var(--ink-soft);margin:0}
