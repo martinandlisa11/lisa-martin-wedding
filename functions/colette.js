@@ -1,6 +1,6 @@
 
 const COLETTE_PW='jaimecolette';
-const ADMIN_PW='colete';
+const ADMIN_PW='colette';
 const ESS=[['papier','Papier toilette'],['vaisselle','Produit vaisselle'],['toilettes','Produit pour nettoyer les toilettes'],['sol','Produit pour nettoyer le sol'],['aspirateur','Sacs pour l\u2019aspirateur'],['essuietout','Essuie-tout'],['sacspoubelle','Sacs poubelle']];
 function j(d,s=200){return new Response(JSON.stringify(d),{status:s,headers:{'Content-Type':'application/json','Cache-Control':'no-store'}})}
 async function init(env){
