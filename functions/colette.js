@@ -104,7 +104,7 @@ export async function handleColette(request,env){
  }
  if(path==='/api/colette/essentials'&&method==='GET'){
    const {results}=await env.DB.prepare("SELECT key,status,updated_by,updated_at,label FROM colette_essentials").all();
-   const base=ESS.filter(([key])=>{const r=results.find(x=>x.key===key);return !r||r.status!=='deleted'}).map(([key,label])=>({key,label,...(results.find(r=>r.key===key)||{status:'ok',updated_by:''})}));const extra=results.filter(r=>r.label&&r.label!=='__deleted__'&&!ESS.some(([k])=>k===r.key));return j({items:[...base,...extra]});
+   const base=ESS.filter(([key])=>{const r=results.find(x=>x.key===key);return !r||r.status!=='deleted'}).map(([key,label])=>({...(results.find(r=>r.key===key)||{status:'ok',updated_by:''}),key,label}));const extra=results.filter(r=>r.label&&r.label!=='__deleted__'&&!ESS.some(([k])=>k===r.key));return j({items:[...base,...extra]});
  }
  if(path==='/api/colette/essentials'&&method==='POST'){
    await env.DB.prepare("UPDATE colette_essentials SET status=?,updated_by=?,updated_at=? WHERE key=?").bind(body.status,body.name||actor,new Date().toISOString(),body.key).run();
