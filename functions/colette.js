@@ -60,8 +60,11 @@ export async function handleColette(request,env){
    return j({ok:true,code});
  }
  if(path==='/api/colette/cancel'&&method==='POST'){
-   const r=await env.DB.prepare("DELETE FROM colette_reservations WHERE code=?").bind(String(body.code||'').trim().toUpperCase()).run();
-   return r.meta.changes?j({ok:true}):j({error:'Code introuvable.'},404);
+   const row=await env.DB.prepare("SELECT name,start,end FROM colette_reservations WHERE id=?").bind(body.id).first();
+   if(!row) return j({error:'Réservation introuvable.'},404);
+   await env.DB.prepare("DELETE FROM colette_reservations WHERE id=?").bind(body.id).run();
+   await env.DB.prepare("INSERT INTO colette_log(action,created_at) VALUES(?,?)").bind('Suppression — '+row.name+' du '+row.start+' au '+row.end,new Date().toISOString()).run();
+   return j({ok:true});
  }
  if(path==='/api/colette/messages'&&method==='GET'){
    const {results}=await env.DB.prepare("SELECT name,text,created_at FROM colette_messages ORDER BY id DESC LIMIT 100").all();
