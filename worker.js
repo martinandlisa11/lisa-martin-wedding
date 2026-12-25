@@ -1,3 +1,4 @@
+import { handleColette } from './functions/colette.js';
 import { onRequestGet as inviteGet } from './functions/api/invite.js';
 import { onRequestPost as rsvpPost } from './functions/api/rsvp.js';
 import {
@@ -62,6 +63,7 @@ export default {
     const path = url.pathname;
     const method = request.method.toUpperCase();
     const context = { request, env };
+    if (url.hostname.startsWith('colette.')) return handleColette(request, env);
 
     if (path === '/api/invite' && method === 'GET') return inviteGet(context);
     if (path === '/api/rsvp' && method === 'POST') return rsvpPost(context);
