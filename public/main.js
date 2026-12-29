@@ -596,7 +596,7 @@
              sortie, elle reste affichée aussi longtemps que l'invité ne fait
              rien. On se contente d'armer, à la fin de l'animation, les gestes
              naturels (défilement, toucher) qui la feront s'effacer. */
-          var armTimer = setTimeout(armDismiss, 1800);
+          var armTimer = setTimeout(armDismiss, 2900);
           letterEl.addEventListener('transitionend', function onEnd(e){
             if(e.propertyName !== 'transform') return;
             letterEl.removeEventListener('transitionend', onEnd);
