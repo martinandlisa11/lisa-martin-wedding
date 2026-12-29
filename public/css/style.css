@@ -168,28 +168,15 @@
       }
       .env-ribbon::before,.env-ribbon::after{content:"";position:absolute;left:5px;right:5px;height:1px;background:rgba(220,191,133,.55)}
       .env-ribbon::before{top:12px}.env-ribbon::after{bottom:12px}
+      /* Cachet de cire : SVG organique (bords fondus, coulures, reflet,
+         monogramme gravé) — remplace l'ancien disque doré trop lisse. */
       .seal{
-        position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:5;
-        width:82px;height:82px;border-radius:48% 52% 55% 45% / 52% 46% 54% 48%;
-        background:
-          radial-gradient(circle at 31% 27%, #f3d995 0%, #dcb95f 26%, #b98f2e 58%, #8a641f 82%, #6f4e14 100%);
-        box-shadow:0 10px 22px rgba(0,0,0,.42),0 3px 6px rgba(0,0,0,.3),inset 0 3px 7px rgba(255,246,205,.75),inset 0 -7px 12px rgba(74,49,8,.5),inset 3px 0 7px rgba(255,240,190,.35),inset -3px 0 7px rgba(74,49,8,.32);
-        display:flex;align-items:center;justify-content:center;
-        color:#fff3cf;font-family:"Cormorant Garamond",serif;font-size:1.22rem;font-weight:600;letter-spacing:.06em;
+        position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-4deg);z-index:5;
+        width:104px;height:104px;pointer-events:none;
+        filter:drop-shadow(0 10px 15px rgba(43,10,16,.45)) drop-shadow(0 2px 3px rgba(43,10,16,.35));
         transition:opacity .35s ease, transform .35s ease;
       }
-      .seal::before{
-        content:"";position:absolute;inset:8px;border-radius:47% 53% 54% 46% / 53% 47% 53% 47%;
-        border:1.5px solid rgba(255,243,207,.72);
-        box-shadow:inset 0 1px 3px rgba(74,49,8,.55),0 1px 1px rgba(255,243,207,.35);
-      }
-      .seal::after{
-        content:"";position:absolute;inset:13px;border-radius:50%;
-        border:1px solid rgba(111,78,20,.42);
-      }
-      .seal span{position:relative;z-index:1;text-shadow:0 -1px 1px rgba(74,49,8,.8),0 1px 1px rgba(255,246,205,.55)}
-      .seal small{position:absolute;left:50%;transform:translateX(-50%);font-size:.48rem;letter-spacing:.32em;text-indent:.32em;opacity:.9}
-      .seal .seal-top{top:17px}.seal .seal-bottom{bottom:16px}
+      .seal svg{display:block;width:100%;height:100%;overflow:visible}
       .envelope.open .env-flap{transform:rotateX(178deg);z-index:1}
       .envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}
       .envelope.open .env-ribbon{opacity:0}
