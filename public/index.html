@@ -41,7 +41,7 @@
       </div>
       <div class="env-scene">
         <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Ouvrir l'enveloppe" data-i18n-aria="envOpenAria">
-          <div class="env-back"></div>
+          <img class="env-photo" src="assets/images/envelope-burgundy.svg" alt="" aria-hidden="true" />
           <div class="letter" aria-hidden="true">
             <div class="l-guest" id="letterGuest" hidden></div>
             <div class="l-script">Lisa &amp; Martin</div>
@@ -50,52 +50,6 @@
             <div class="l-place">Ritz Paris</div>
             <div class="l-rule"></div>
           </div>
-          <div class="env-front"></div>
-          <div class="env-flap"></div>
-          <div class="env-ribbon" aria-hidden="true"></div>
-          <div class="seal" aria-hidden="true"><svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" focusable="false">
-            <defs>
-              <radialGradient id="waxBody" cx="36%" cy="30%" r="78%">
-                <stop offset="0%" stop-color="#b04a5a"/><stop offset="34%" stop-color="#8c2c3e"/>
-                <stop offset="68%" stop-color="#5e2129"/><stop offset="100%" stop-color="#3a1017"/>
-              </radialGradient>
-              <radialGradient id="waxStamp" cx="42%" cy="36%" r="75%">
-                <stop offset="0%" stop-color="#93364a"/><stop offset="70%" stop-color="#671f2c"/>
-                <stop offset="100%" stop-color="#4a1620"/>
-              </radialGradient>
-              <filter id="waxRough" x="-12%" y="-12%" width="124%" height="124%">
-                <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="n"/>
-                <feDisplacementMap in="SourceGraphic" in2="n" scale="7"/>
-              </filter>
-              <filter id="waxSoft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
-              <filter id="waxGrain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11"/><feColorMatrix type="saturate" values="0"/></filter>
-              <clipPath id="waxClip"><path d="M70 13 C85 11 97 19 105 30 C117 34 125 46 122 58 C129 68 127 83 118 91 C121 105 110 117 98 119 C92 129 78 133 68 127 C54 131 40 125 34 115 C20 113 11 101 16 89 C8 79 10 64 18 56 C15 42 26 29 38 27 C45 17 57 14 70 13 Z"/></clipPath>
-            </defs>
-            <ellipse cx="72" cy="126" rx="46" ry="9" fill="rgba(43,10,16,.38)" filter="url(#waxSoft)"/>
-            <g filter="url(#waxRough)">
-              <path d="M70 13 C85 11 97 19 105 30 C117 34 125 46 122 58 C129 68 127 83 118 91 C121 105 110 117 98 119 C92 129 78 133 68 127 C54 131 40 125 34 115 C20 113 11 101 16 89 C8 79 10 64 18 56 C15 42 26 29 38 27 C45 17 57 14 70 13 Z" fill="url(#waxBody)"/>
-              <ellipse cx="101" cy="115" rx="7" ry="10" transform="rotate(18 101 115)" fill="#571c26"/>
-              <ellipse cx="31" cy="108" rx="5.5" ry="8" transform="rotate(-24 31 108)" fill="#671f2c"/>
-              <circle cx="70" cy="69" r="38" fill="url(#waxStamp)"/>
-            </g>
-            <g clip-path="url(#waxClip)">
-              <rect x="8" y="8" width="124" height="124" filter="url(#waxGrain)" opacity="0.14"/>
-              <ellipse cx="47" cy="36" rx="27" ry="13" transform="rotate(-28 47 36)" fill="#fff" opacity="0.19" filter="url(#waxSoft)"/>
-              <ellipse cx="40" cy="31" rx="13" ry="6" transform="rotate(-28 40 31)" fill="#fff" opacity="0.26" filter="url(#waxSoft)"/>
-              <ellipse cx="104" cy="108" rx="30" ry="16" transform="rotate(-24 104 108)" fill="#1d0509" opacity="0.34" filter="url(#waxSoft)"/>
-            </g>
-            <circle cx="70" cy="70.4" r="38" fill="none" stroke="rgba(255,196,178,.38)" stroke-width="1.6"/>
-            <circle cx="70" cy="68.6" r="38" fill="none" stroke="rgba(24,4,9,.55)" stroke-width="1.8"/>
-            <circle cx="70" cy="69" r="33.5" fill="none" stroke="rgba(24,4,9,.30)" stroke-width="1"/>
-            <g font-family="'Cormorant Garamond',Georgia,serif" text-anchor="middle">
-              <path d="M70 40 L72 45 L70 50 L68 45 Z" transform="translate(0 .9)" fill="rgba(255,196,178,.45)"/>
-              <path d="M70 40 L72 45 L70 50 L68 45 Z" fill="#380e16"/>
-              <text x="70" y="80.4" font-size="27" font-weight="600" letter-spacing="2" fill="rgba(255,196,178,.42)">L·M</text>
-              <text x="70" y="79.2" font-size="27" font-weight="600" letter-spacing="2" fill="#380e16">L·M</text>
-              <path d="M70 89 L72 94 L70 99 L68 94 Z" transform="translate(0 .9)" fill="rgba(255,196,178,.45)"/>
-              <path d="M70 89 L72 94 L70 99 L68 94 Z" fill="#380e16"/>
-            </g>
-          </svg></div>
         </div>
       </div>
       <div class="env-cta">

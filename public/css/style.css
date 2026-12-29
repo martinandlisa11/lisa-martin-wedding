@@ -72,115 +72,51 @@
         .nav ul a{padding:4px 9px;font-size:.78rem}
       }
 
-      /* ---------- Envelope overlay ---------- */
+      /* ---------- Envelope overlay ----------
+         Inspiration (reel NoblePaperieCo « The Garnet Letter ») : fond
+         crème dentelle, enveloppe bordeaux photographiée (rabat festonné,
+         pivoines gaufrées, cachet de cire ivoire L·M), texte bordeaux. */
       .envelope-overlay{
         position:fixed;inset:0;z-index:100;
         background:
-          radial-gradient(1200px 700px at 50% 18%, #22335a 0%, transparent 60%),
-          radial-gradient(900px 600px at 85% 90%, #1a2745 0%, transparent 55%),
-          var(--night);
+          radial-gradient(900px 560px at 12% 0%, rgba(255,252,244,.95) 0%, transparent 55%),
+          radial-gradient(900px 620px at 88% 100%, rgba(233,216,190,.8) 0%, transparent 55%),
+          radial-gradient(700px 500px at 85% 8%, rgba(244,232,211,.75) 0%, transparent 60%),
+          linear-gradient(165deg,#f8f1e2 0%,#f3e8d3 52%,#ecdcc0 100%);
         display:flex;flex-direction:column;align-items:center;justify-content:center;
         padding:24px 18px calc(24px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
         transition:opacity 1s ease, visibility 1s;
       }
       .envelope-overlay.gone{opacity:0;visibility:hidden;pointer-events:none}
-      .env-intro{color:var(--ivory);text-align:center;margin-bottom:34px}
-      .env-intro .for{letter-spacing:.34em;text-transform:uppercase;font-size:.78rem;color:var(--gold-soft)}
-      .env-intro h1{font-family:"Great Vibes",cursive;font-weight:400;font-size:clamp(2.4rem,7vw,3.6rem);margin:.25em 0 0;color:#fff8e9;line-height:1.15}
-      .env-scene{perspective:1400px;width:min(380px,88vw)}
-      .envelope{position:relative;width:100%;aspect-ratio:1.58;cursor:pointer;filter:drop-shadow(0 34px 44px rgba(0,0,0,.55))}
-      .envelope::before{
-        content:"";position:absolute;inset:-9px;border:1px solid rgba(201,169,97,.55);border-radius:10px;pointer-events:none;z-index:6;
-        background:linear-gradient(135deg,transparent 0 46%,rgba(201,169,97,.16) 50%,transparent 54% 100%);
-      }
-      .envelope::after{
-        content:"";position:absolute;inset:-5px;border:1px solid rgba(201,169,97,.22);border-radius:8px;pointer-events:none;z-index:6;
-      }
-      .env-back{
-        position:absolute;inset:0;border-radius:6px;overflow:hidden;
-        background:
-          repeating-linear-gradient(0deg,rgba(94,33,41,.028) 0 1px,transparent 1px 4px),
-          repeating-linear-gradient(90deg,rgba(94,33,41,.022) 0 1px,transparent 1px 5px),
-          radial-gradient(120% 90% at 20% 0%,rgba(255,255,255,.75),transparent 55%),
-          linear-gradient(160deg,#faf3df,#ecdfc2 58%,#e2d0a8);
-        box-shadow:inset 0 0 0 1px rgba(168,132,47,.55),inset 0 0 0 5px rgba(255,252,242,.5),inset 0 0 0 6px rgba(168,132,47,.28),0 30px 60px rgba(0,0,0,.5);
+      .env-intro{color:#5e2129;text-align:center;margin-bottom:26px}
+      .env-intro .for{letter-spacing:.34em;text-transform:uppercase;font-size:.78rem;color:#7a2e3a}
+      .env-intro h1{font-family:"Great Vibes",cursive;font-weight:400;font-size:clamp(2.6rem,8vw,3.8rem);margin:.22em 0 0;color:#5e2129;line-height:1.15}
+      .env-scene{perspective:1400px;width:min(440px,94vw)}
+      .envelope{position:relative;width:100%;aspect-ratio:1100/652;cursor:pointer}
+      .env-photo{
+        position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
+        border-radius:4px;box-shadow:0 30px 55px rgba(94,33,41,.34),0 8px 18px rgba(94,33,41,.22);
+        transition:transform 1.1s cubic-bezier(.22,.8,.3,1), filter 1.1s ease;
       }
       .letter{
-        position:absolute;left:4.5%;right:4.5%;top:4.5%;bottom:7%;z-index:2;
+        position:absolute;left:7%;right:7%;top:6%;bottom:8%;z-index:2;
         background:
           repeating-linear-gradient(0deg,rgba(168,132,47,.025) 0 1px,transparent 1px 4px),
           linear-gradient(180deg,#fffef9,#fdf6e7);
         border:1px solid rgba(168,132,47,.6);border-radius:4px;
-        box-shadow:0 10px 26px rgba(13,20,36,.22),inset 0 0 0 4px #fffef9,inset 0 0 0 5px rgba(168,132,47,.45),inset 0 0 0 9px rgba(253,246,231,.9),inset 0 0 0 10px rgba(168,132,47,.18);
+        box-shadow:0 18px 38px rgba(67,21,28,.30),inset 0 0 0 4px #fffef9,inset 0 0 0 5px rgba(168,132,47,.45),inset 0 0 0 9px rgba(253,246,231,.9),inset 0 0 0 10px rgba(168,132,47,.18);
         display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-        padding:14px 16px;color:#232a47;
-        transition:transform 1.05s cubic-bezier(.22,.8,.3,1) .6s;
+        padding:14px 16px;color:#5e2129;
+        opacity:0;transform:translateY(14%) scale(.96);pointer-events:none;
+        transition:transform 1.05s cubic-bezier(.22,.8,.3,1) .45s, opacity .7s ease .45s;
       }
       .letter .l-script{font-family:"Great Vibes",cursive;font-size:clamp(1.7rem,6vw,2.3rem);color:#8a6a24;line-height:1.1}
-      .letter .l-marry{letter-spacing:.3em;text-transform:uppercase;font-size:.62rem;margin-top:6px;color:#6b7194}
+      .letter .l-marry{letter-spacing:.3em;text-transform:uppercase;font-size:.62rem;margin-top:6px;color:#7a2e3a}
       .letter .l-date{font-family:"Cormorant Garamond",serif;font-size:clamp(1.05rem,4vw,1.3rem);font-weight:600;margin-top:8px;letter-spacing:.04em}
-      .letter .l-place{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:.95rem;color:#6b7194;margin-top:2px}
+      .letter .l-place{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:.95rem;color:#7a2e3a;margin-top:2px}
       .letter .l-rule{width:44px;height:1px;background:var(--gold);margin-top:10px;opacity:.7}
-      .env-front{
-        position:absolute;inset:0;z-index:3;border-radius:6px;overflow:hidden;
-        background:
-          repeating-linear-gradient(0deg,rgba(94,33,41,.028) 0 1px,transparent 1px 4px),
-          repeating-linear-gradient(90deg,rgba(94,33,41,.02) 0 1px,transparent 1px 5px),
-          radial-gradient(110% 80% at 50% 115%,rgba(255,255,255,.55),transparent 60%),
-          linear-gradient(200deg,#f6ecd4,#e9dbb8 62%,#ddc99c);
-        clip-path:polygon(0 32%, 50% 62%, 100% 32%, 100% 100%, 0 100%);
-        box-shadow:inset 0 0 0 1px rgba(168,132,47,.45),inset 0 -14px 28px rgba(138,106,36,.12);
-      }
-      .env-front::before{
-        content:"";position:absolute;inset:7px;border:1px solid rgba(168,132,47,.38);border-radius:3px;
-        clip-path:polygon(0 30%, 50% 62%, 100% 30%, 100% 100%, 0 100%);
-      }
-      .env-front::after{
-        position:absolute;left:0;right:0;bottom:12px;text-align:center;
-        content:"✦  ✦  ✦";color:rgba(138,106,36,.5);font-size:.55rem;letter-spacing:.9em;text-indent:.9em;
-      }
-      .env-flap{
-        position:absolute;left:0;right:0;top:0;height:64%;z-index:4;
-        background:
-          repeating-linear-gradient(0deg,rgba(94,33,41,.026) 0 1px,transparent 1px 4px),
-          radial-gradient(90% 100% at 50% 0%,rgba(255,255,255,.65),transparent 62%),
-          linear-gradient(180deg,#f2e7cb,#e6d5ac 72%,#dcc794);
-        /* Le rabat épouse exactement le V du devant (et le recouvre d'un
-           cheveu) : rabat + devant couvrent toute l'enveloppe, donc la
-           carte blanche reste entièrement invisible tant qu'elle est fermée. */
-        clip-path:polygon(0 0, 100% 0, 100% 52%, 50% 99%, 0 52%);
-        transform-origin:top center;
-        transition:transform .75s cubic-bezier(.5,0,.3,1), z-index 0s .38s;
-        box-shadow:inset 0 -2px 0 rgba(168,132,47,.65),inset 0 -7px 0 rgba(255,250,235,.35);
-      }
-      .env-flap::after{
-        content:"";position:absolute;inset:0;
-        background:linear-gradient(115deg,transparent 42%,rgba(255,248,222,.38) 50%,transparent 58%);
-        clip-path:polygon(0 0, 100% 0, 100% 52%, 50% 99%, 0 52%);
-      }
-      .env-ribbon{
-        position:absolute;top:0;bottom:0;left:50%;width:38px;transform:translateX(-50%);z-index:4;pointer-events:none;
-        background:
-          linear-gradient(90deg,rgba(0,0,0,.16),transparent 18% 82%,rgba(0,0,0,.16)),
-          linear-gradient(180deg,var(--burgundy),var(--burgundy-deep));
-        box-shadow:inset 3px 0 0 rgba(201,169,97,.85),inset -3px 0 0 rgba(201,169,97,.85),0 0 18px rgba(67,21,28,.22);
-        transition:opacity .35s ease;
-      }
-      .env-ribbon::before,.env-ribbon::after{content:"";position:absolute;left:5px;right:5px;height:1px;background:rgba(220,191,133,.55)}
-      .env-ribbon::before{top:12px}.env-ribbon::after{bottom:12px}
-      /* Cachet de cire : SVG organique (bords fondus, coulures, reflet,
-         monogramme gravé) — remplace l'ancien disque doré trop lisse. */
-      .seal{
-        position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-4deg);z-index:5;
-        width:104px;height:104px;pointer-events:none;
-        filter:drop-shadow(0 10px 15px rgba(43,10,16,.45)) drop-shadow(0 2px 3px rgba(43,10,16,.35));
-        transition:opacity .35s ease, transform .35s ease;
-      }
-      .seal svg{display:block;width:100%;height:100%;overflow:visible}
-      .envelope.open .env-flap{transform:rotateX(178deg);z-index:1}
-      .envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.6)}
-      .envelope.open .env-ribbon{opacity:0}
-      .envelope.open .letter{transform:translateY(-54%)}
+      .envelope.open .env-photo{transform:translateY(5%) scale(.985);filter:brightness(.97)}
+      .envelope.open .letter{opacity:1;transform:translateY(-56%)}
       .env-cta{margin-top:38px;text-align:center}
       .btn{
         display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -188,12 +124,12 @@
         font-family:"Jost",sans-serif;font-size:.92rem;letter-spacing:.22em;text-transform:uppercase;
         border:1px solid var(--gold);text-decoration:none;transition:all .25s ease;
       }
-      .btn-gold{background:linear-gradient(160deg,#d9ba72,#b28c3e);color:#1d2542;border-color:transparent;font-weight:500}
+      .btn-gold{background:linear-gradient(160deg,#7a2e3a,#5e2129);color:#f8f1e2;border-color:transparent;font-weight:500;box-shadow:0 12px 26px rgba(94,33,41,.32)}
       .btn-gold:hover{filter:brightness(1.07)}
       .btn-ghost{background:transparent;color:var(--gold)}
       .btn-ghost:hover{background:var(--bg-soft)}
-      .env-hint{color:#9aa5c4;font-size:.85rem;margin-top:14px;letter-spacing:.06em}
-      .env-guest{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(1.25rem,4.5vw,1.6rem);color:var(--gold-soft);margin-top:14px;line-height:1.3}
+      .env-hint{color:#7a2e3a;font-size:.85rem;margin-top:14px;letter-spacing:.06em}
+      .env-guest{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(1.25rem,4.5vw,1.6rem);color:#7a2e3a;margin-top:14px;line-height:1.3}
       html[lang="zh"] .env-guest{font-family:"Cormorant Garamond","Noto Serif SC",Georgia,serif;font-style:normal}
       .letter .l-guest{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(.95rem,3.4vw,1.1rem);color:#8a6a24;margin-bottom:6px;line-height:1.25}
       html[lang="zh"] .letter .l-guest{font-family:"Cormorant Garamond","Noto Serif SC",Georgia,serif;font-style:normal}
@@ -388,7 +324,7 @@
 
       @media (prefers-reduced-motion: reduce){
         html{scroll-behavior:auto}
-        .letter,.env-flap,.seal,.gallery button img,main,footer{transition:none}
+        .letter,.env-photo,.gallery button img,main,footer{transition:none}
       }
 
       /* ---------- Choix de la langue ---------- */
