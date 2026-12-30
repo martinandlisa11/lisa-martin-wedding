@@ -62,6 +62,8 @@
             scrollCue: "Scroll",
             cdAria: "Countdown to the wedding",
             cdKicker: "The countdown is on…",
+            envCdTitle: "The countdown is on!",
+            envMonths: "Months",
             cdTitle: "The Countdown",
             cdLead: "On Friday, October 8, 2027, we will exchange our vows before our families and our friends, at the Ritz Paris. Here is how long we still have to wait:",
             cdDays: "Days",
@@ -297,6 +299,8 @@
             scrollCue: "向下滚动",
             cdAria: "婚礼倒计时",
             cdKicker: "就快到了…",
+            envCdTitle: "倒计时开始啦！",
+            envMonths: "个月",
             cdTitle: "倒计时",
             cdLead: "2027年10月8日星期五，我们将在巴黎丽思酒店，在家人和朋友面前交换誓言。距离那一天还有：",
             cdDays: "天",
@@ -689,6 +693,25 @@
           setTimeout(tick, 1000);
         }
         if (cdWrap && dEl && hEl && mEl && sEl) tick();
+
+        /* ----- Compte à rebours de l'enveloppe (mois/jours/heures/min/sec) ----- */
+        (function(){
+          var ids=['env-cd-months','env-cd-days','env-cd-hours','env-cd-mins','env-cd-secs'];
+          var els=ids.map(function(id){return document.getElementById(id);});
+          if(els.indexOf(null)!==-1) return;
+          var end=new Date('2027-10-08T17:00:00+02:00');
+          function tickEnv(){
+            var now=new Date(); if(now>=end){els.forEach(function(e){e.textContent='0';});return;}
+            var months=(end.getFullYear()-now.getFullYear())*12+(end.getMonth()-now.getMonth());
+            var anchor=new Date(now.getFullYear(),now.getMonth()+months,now.getDate(),now.getHours(),now.getMinutes(),now.getSeconds());
+            if(anchor>end){months--;anchor=new Date(now.getFullYear(),now.getMonth()+months,now.getDate(),now.getHours(),now.getMinutes(),now.getSeconds());}
+            var diff=end-anchor;
+            var vals=[months,Math.floor(diff/86400000),Math.floor(diff%86400000/3600000),Math.floor(diff%3600000/60000),Math.floor(diff%60000/1000)];
+            vals.forEach(function(v,i){els[i].textContent=(i>1&&v<10?'0':'')+v;});
+            setTimeout(tickEnv,1000);
+          }
+          tickEnv();
+        })();
 
         /* ----- Ajouter au calendrier (.ics) ----- */
         function downloadIcs(){

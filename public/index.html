@@ -43,9 +43,15 @@
         <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Ouvrir l'enveloppe" data-i18n-aria="envOpenAria">
           <div class="env-interior" aria-hidden="true"></div>
           <div class="env-photos" aria-hidden="true">
-            <figure class="env-polaroid p-left"><img src="assets/images/paris-seine.svg" alt="" /></figure>
-            <figure class="env-polaroid p-center"><img src="assets/images/image-28.webp" alt="" /></figure>
-            <figure class="env-polaroid p-right"><img src="assets/images/touquet.svg" alt="" /></figure>
+            <div class="env-card env-save"><svg class="env-flower f1" viewBox="0 0 40 40" aria-hidden="true"><g fill="#fffdf6" stroke="#d8c49a" stroke-width="1"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="31" rx="6" ry="9"/><ellipse cx="9" cy="20" rx="9" ry="6"/><ellipse cx="31" cy="20" rx="9" ry="6"/><ellipse cx="12" cy="12" rx="6" ry="8" transform="rotate(-45 12 12)"/><ellipse cx="28" cy="28" rx="6" ry="8" transform="rotate(-45 28 28)"/></g><circle cx="20" cy="20" r="4" fill="#c9a24b"/></svg><svg class="env-flower f2" viewBox="0 0 40 40" aria-hidden="true"><g fill="#fffdf6" stroke="#d8c49a" stroke-width="1"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="31" rx="6" ry="9"/><ellipse cx="9" cy="20" rx="9" ry="6"/><ellipse cx="31" cy="20" rx="9" ry="6"/><ellipse cx="12" cy="12" rx="6" ry="8" transform="rotate(-45 12 12)"/><ellipse cx="28" cy="28" rx="6" ry="8" transform="rotate(-45 28 28)"/></g><circle cx="20" cy="20" r="4" fill="#c9a24b"/></svg><svg class="env-flower f3" viewBox="0 0 40 40" aria-hidden="true"><g fill="#fffdf6" stroke="#d8c49a" stroke-width="1"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="31" rx="6" ry="9"/><ellipse cx="9" cy="20" rx="9" ry="6"/><ellipse cx="31" cy="20" rx="9" ry="6"/><ellipse cx="12" cy="12" rx="6" ry="8" transform="rotate(-45 12 12)"/><ellipse cx="28" cy="28" rx="6" ry="8" transform="rotate(-45 28 28)"/></g><circle cx="20" cy="20" r="4" fill="#c9a24b"/></svg><div class="env-save-title" data-i18n="heroSave">Gardez la date</div><div class="env-save-names">Lisa &amp; Martin</div><div class="env-save-date">08 · 10 · 2027</div></div>
+            <figure class="env-polaroid p-photo"><img src="assets/images/envelope-photo.svg" alt="" /></figure>
+            <div class="env-card env-countdown"><div class="env-cd-title"><span data-i18n="envCdTitle">Le compte à rebours est lancé !</span></div><div class="env-cd-grid">
+              <span><b id="env-cd-months">—</b><small data-i18n="envMonths">Mois</small></span><i>:</i>
+              <span><b id="env-cd-days">—</b><small data-i18n="cdDays">Jours</small></span><i>:</i>
+              <span><b id="env-cd-hours">—</b><small data-i18n="cdHours">Heures</small></span><i>:</i>
+              <span><b id="env-cd-mins">—</b><small data-i18n="cdMins">Minutes</small></span><i>:</i>
+              <span><b id="env-cd-secs">—</b><small data-i18n="cdSecs">Secondes</small></span>
+            </div><div class="env-tassel" aria-hidden="true"></div></div>
           </div>
           <img class="env-photo env-pocket" src="assets/images/envelope-pocket.svg" alt="" aria-hidden="true" />
           <img class="env-photo env-flap" src="assets/images/envelope-burgundy.svg" alt="" aria-hidden="true" />

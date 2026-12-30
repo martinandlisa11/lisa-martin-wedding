@@ -126,20 +126,50 @@
         clip-path:polygon(0 0,100% 0,100% 40%,86% 57%,68% 65%,59% 64%,56% 82%,50% 89%,44% 82%,41% 64%,32% 65%,14% 57%,0 40%);
         transition:transform 1.15s cubic-bezier(.3,.7,.3,1) .25s,opacity .5s ease .95s,filter 1.1s ease}
       .env-photos{position:absolute;inset:0;z-index:2;pointer-events:none}
-      .env-polaroid{position:absolute;left:50%;top:8%;width:40%;margin:0;padding:5px 5px 16px;background:#fffdf7;
+      .env-polaroid{position:absolute;left:50%;top:8%;width:42%;z-index:2;margin:0;padding:5px 5px 16px;background:#fffdf7;
         border-radius:3px;box-shadow:0 14px 30px rgba(67,21,28,.35);opacity:0;
         transform:translate(-50%,26%) rotate(0deg) scale(.82);
         transition:transform 1.15s cubic-bezier(.2,1.25,.35,1),opacity .6s ease}
-      .env-polaroid img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 32%;display:block;border-radius:2px}
+      .env-polaroid img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 28%;display:block;border-radius:2px}
       .env-sparkles{position:absolute;left:50%;top:58%;z-index:6;pointer-events:none}
       .env-sparkles i{position:absolute;width:6px;height:6px;border-radius:50%;opacity:0;
         background:radial-gradient(circle,#ffe9a8,#c9a24b);box-shadow:0 0 10px 2px rgba(233,199,106,.8)}
       .envelope.open .env-flap{transform:rotateX(-168deg);opacity:0}
       .envelope.open .env-pocket{transform:translateY(7%) scale(.99);filter:brightness(.98)}
       .envelope.open .letter{opacity:1;transform:translateY(-52%)}
-      .envelope.open .p-left{opacity:1;transform:translate(-122%,-72%) rotate(-14deg);transition-delay:1.15s}
-      .envelope.open .p-center{opacity:1;transform:translate(-50%,-98%) rotate(-2deg);transition-delay:1.3s}
-      .envelope.open .p-right{opacity:1;transform:translate(22%,-72%) rotate(14deg);transition-delay:1.45s}
+      .env-card{position:absolute;left:50%;top:8%;opacity:0;color:#5e2129;text-align:center;
+        background:linear-gradient(180deg,#fffef9,#fbf2df);box-shadow:0 16px 34px rgba(67,21,28,.32);
+        transform:translate(-50%,30%) scale(.82);transition:transform 1.15s cubic-bezier(.2,1.25,.35,1),opacity .6s ease}
+      .env-save{width:40%;z-index:1;padding:12% 6% 9%;border:1px solid rgba(168,132,47,.55);
+        border-radius:999px 999px 14px 14px / 180px 180px 14px 14px}
+      .env-save::after{content:"";position:absolute;inset:5px;border:1px solid rgba(168,132,47,.4);border-radius:inherit;pointer-events:none}
+      .env-flower{position:absolute;width:24%;filter:drop-shadow(0 2px 3px rgba(94,33,41,.25))}
+      .env-flower.f1{left:-7%;top:-4%;transform:rotate(-18deg)}
+      .env-flower.f2{right:-7%;top:2%;width:19%;transform:rotate(22deg)}
+      .env-flower.f3{left:2%;bottom:-6%;width:17%;transform:rotate(12deg)}
+      .env-save-title{font-family:"Great Vibes",cursive;font-size:clamp(1.25rem,5.4vw,1.7rem);color:#8a6a24;line-height:1.15}
+      html[lang="zh"] .env-save-title{font-family:"Noto Serif SC",serif;font-size:clamp(.95rem,4vw,1.2rem)}
+      .env-save-names{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.68rem;margin-top:6px}
+      .env-save-date{font-family:"Cormorant Garamond",serif;font-size:1rem;letter-spacing:.18em;margin-top:4px;color:#7a2e3a}
+      .env-countdown{top:auto;bottom:-4%;width:84%;z-index:7;padding:14px 10px 18px;
+        border:1px solid rgba(168,132,47,.6);
+        border-radius:50% 50% 46% 46% / 34% 34% 22% 22%}
+      .env-countdown::after{content:"";position:absolute;inset:5px;border:1px solid rgba(122,46,58,.45);border-radius:inherit;pointer-events:none}
+      .env-cd-title{font-family:"Great Vibes",cursive;font-size:clamp(1.15rem,5vw,1.55rem);white-space:nowrap;color:#7a2e3a;line-height:1.1}
+      html[lang="zh"] .env-cd-title{font-family:"Noto Serif SC",serif;font-size:clamp(1rem,4.4vw,1.3rem)}
+      .env-cd-grid{display:flex;align-items:flex-start;justify-content:center;gap:2px;margin-top:6px}
+      .env-cd-grid span{display:flex;flex-direction:column;min-width:15%}
+      .env-cd-grid b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(1.05rem,4.6vw,1.45rem);line-height:1}
+      .env-cd-grid small{font-size:.48rem;letter-spacing:.14em;text-transform:uppercase;color:#7a2e3a;margin-top:3px}
+      .env-cd-grid i{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:1.1rem;line-height:1}
+      .env-tassel{position:absolute;left:50%;bottom:-44px;width:26px;height:48px;transform:translateX(-50%);
+        background:repeating-linear-gradient(90deg,#e9dcc0 0 2px,#cbb489 2px 3px);
+        clip-path:polygon(42% 0,58% 0,78% 22%,100% 100%,0 100%,22% 22%);border-radius:0 0 50% 50%}
+      .env-tassel::before{content:"";position:absolute;left:50%;top:-9px;width:9px;height:9px;border-radius:50%;
+        transform:translateX(-50%);background:radial-gradient(circle at 35% 30%,#ffe9a8,#a8822f)}
+      .envelope.open .env-save{opacity:1;transform:translate(-114%,-108%) rotate(-9deg);transition-delay:1.2s}
+      .envelope.open .p-photo{opacity:1;transform:translate(12%,-112%) rotate(7deg);transition-delay:1.4s}
+      .envelope.open .env-countdown{opacity:1;transform:translate(-50%,34%) rotate(-1deg);transition-delay:1.65s}
       .envelope.open .env-sparkles i{animation:envSparkle 1.1s ease-out .15s both}
       .envelope.open .env-sparkles i:nth-child(2){animation-delay:.25s}
       .envelope.open .env-sparkles i:nth-child(3){animation-delay:.35s}
@@ -363,7 +393,7 @@
 
       @media (prefers-reduced-motion: reduce){
         html{scroll-behavior:auto}
-        .letter,.env-photo,.env-polaroid,.gallery button img,main,footer{transition:none}.env-sparkles{display:none}
+        .letter,.env-photo,.env-polaroid,.env-card,.gallery button img,main,footer{transition:none}.env-sparkles{display:none}
       }
 
       /* ---------- Choix de la langue ---------- */
