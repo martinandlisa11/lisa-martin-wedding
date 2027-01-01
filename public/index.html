@@ -78,10 +78,10 @@
       <ul>
         <li><a href="index.html#jour-j" data-i18n="navDay">Le jour J</a></li>
         <li><a href="index.html#dresscode" data-i18n="navDress">Dress code</a></li>
+        <li><a href="index.html#rsvp" data-i18n="navRsvp">Répondre</a></li>
         <li><a href="histoire.html" data-i18n="navStory">Notre histoire</a></li>
         <li><a href="galerie.html" data-i18n="navPhotos">Galerie</a></li>
-        <li><a href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="navRegistry">Liste de mariage</a></li>
-        <li><a href="index.html#rsvp" data-i18n="navRsvp">Répondre</a></li>
+        <li><a href="liste-mariage.html" data-i18n="navRegistry">Liste de mariage</a></li>
         <li><span class="lang-switcher" id="langSwitcher" role="group" aria-label="Français / English / 简体中文"><button type="button" data-lang="fr" class="active">FR</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="zh">中文</button></span></li>
       </ul>
     </nav>
@@ -158,15 +158,7 @@
           <p class="lead" data-i18n="dcLead">Pour cette soirée au Ritz, nous vous invitons à une tenue formelle et élégante : robes longues et costumes sombres, dans l'esprit d'une grande soirée parisienne.</p>
           <div class="dc-grid">
             <div class="dc-card reveal">
-              <div class="dc-illus" aria-hidden="true">
-                <svg width="120" height="150" viewBox="0 0 120 150" fill="none" stroke="#5e2129" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="60" cy="14" r="7" fill="#f6ecd4"/>
-                  <path d="M52 26 C50 38 46 48 42 60 L34 118 C33 126 40 130 60 130 C80 130 87 126 86 118 L78 60 C74 48 70 38 68 26" fill="#5e2129" stroke="#43151c"/>
-                  <path d="M52 26 C56 32 64 32 68 26" stroke="#c9a961" fill="none"/>
-                  <path d="M44 92 C52 96 68 96 76 92" stroke="#c9a961" fill="none"/>
-                  <path d="M50 130 L48 142 M70 130 L72 142" />
-                </svg>
-              </div>
+              <div class="dc-illus" aria-hidden="true"><img class="dc-gown" src="assets/images/gown-sketch.svg" alt="" loading="lazy" /></div>
               <div class="dc-tag" data-i18n="dcWomenTag">Pour elles</div>
               <h4 data-i18n="dcWomenTitle">Robe longue de soirée</h4>
               <p data-i18n="dcWomenText">Robe longue ou robe de cocktail habillée, escarpins et pochette. Les tons profonds et les matières nobles — satin, velours, crêpe — seront parfaits sous les dorures du Ritz.</p>
@@ -193,33 +185,14 @@
               <div class="swatch"><i style="background:#f0e3b2"></i><span data-i18n="pal1">Chablis</span></div>
               <div class="swatch"><i style="background:#e9d39a"></i><span data-i18n="pal2">Champagne</span></div>
               <div class="swatch"><i style="background:#d9a441"></i><span data-i18n="pal3">Sauternes</span></div>
-              <div class="swatch"><i style="background:#c96f6f"></i><span data-i18n="pal4">Pinot Noir</span></div>
+              <div class="swatch"><i style="background:#7a1f2b"></i><span data-i18n="pal4">Bourgogne</span></div>
               <div class="swatch"><i style="background:#5e2129"></i><span data-i18n="pal5">Bordeaux</span></div>
             </div>
             </div>
           </div>
           </div>
-          <p class="dc-note" data-i18n="dcNote">Petite attention : merci d'éviter le <strong>blanc, l'ivoire et le crème</strong>, réservés à la mariée — ainsi que les tenues décontractées (jeans, baskets, shorts).</p>
+          <p class="dc-note" data-i18n="dcNote">Petite attention : merci d'éviter le <strong>blanc et l'ivoire</strong>, réservés à la mariée — ainsi que les tenues décontractées (jeans, baskets, shorts).</p>
           <div class="orn"><i>✦</i></div>
-        </div>
-      </section>
-
-
-      <!-- ======== LISTE DE MARIAGE ======== -->
-      <section class="section-soft" id="liste-mariage">
-        <div class="wrap">
-          <div class="kicker" data-i18n="giftKicker">Lisa &amp; Martin · 8 octobre 2027</div>
-          <h3 class="title" data-i18n="giftTitle">Liste de mariage</h3>
-          <p class="lead" data-i18n="giftText">Votre présence est le plus beau des cadeaux. Si vous souhaitez nous gâter, nous avons préparé une liste de mariage.</p>
-          <div class="gift-note gift-panel">
-            <a class="btn btn-ghost" id="registryLink" href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="giftBtn">Découvrir notre liste</a>
-            <p class="gift-wero" data-i18n="giftWero" style="margin-top:22px">Si vous préférez, vous pouvez aussi nous offrir un cadeau en euros via Wero, en scannant ce code :</p>
-            <a href="assets/images/wero-qr.svg" download="wero-lisa-martin.svg" aria-label="Code QR Wero"><img src="assets/images/wero-qr.svg" alt="Code QR Wero" style="width:200px;max-width:60vw;border-radius:12px;margin-top:6px" loading="lazy" /></a>
-            <p class="gift-wero-hint" data-i18n="giftWeroHint" style="font-size:.85em;opacity:.75;margin-top:8px">Sur téléphone : touchez le code pour l'enregistrer, puis scannez-le depuis l'application de votre banque.</p>
-            <p class="gift-venmo" data-i18n="giftVenmo" style="margin-top:26px">Et pour un cadeau en dollars, via Venmo :</p>
-            <a href="https://venmo.com/code?user_id=1536954491469824401&amp;created=1797866328.35431" target="_blank" rel="noopener noreferrer" aria-label="Venmo"><img src="assets/images/venmo-qr.svg" alt="Code QR Venmo" style="width:200px;max-width:60vw;border-radius:12px;margin-top:6px" loading="lazy" /></a>
-            <p class="gift-venmo-hint" data-i18n="giftVenmoHint" style="font-size:.85em;opacity:.75;margin-top:8px">Sur téléphone : touchez le code pour ouvrir Venmo directement.</p>
-          </div>
         </div>
       </section>
 
@@ -272,6 +245,26 @@
             <p id="rsvpResultText" data-i18n="resultText">Nous avons enregistré votre réponse.</p>
           </div>
 
+        </div>
+      </section>
+
+      <!-- ======== EXPLORER ======== -->
+      <section id="explorer">
+        <div class="wrap">
+          <div class="explore-row reveal">
+            <a class="explore-item" href="histoire.html">
+              <span class="explore-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10 C19 6 12 5 7 7 V38 C12 36 19 37 24 41 C29 37 36 36 41 38 V7 C36 5 29 6 24 10 Z"/><path d="M24 10 V41"/></svg></span>
+              <span data-i18n="navStory">Notre histoire</span>
+            </a>
+            <a class="explore-item" href="galerie.html">
+              <span class="explore-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="10" width="34" height="28" rx="3"/><circle cx="17" cy="19" r="3.2"/><path d="M7 33 L18 23 L27 31 L33 26 L41 33"/></svg></span>
+              <span data-i18n="navPhotos">Galerie</span>
+            </a>
+            <a class="explore-item" href="liste-mariage.html">
+              <span class="explore-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="20" width="30" height="20" rx="2"/><path d="M7 20 H41 M24 20 V40"/><path d="M24 20 C16 20 13 12 17 9 C21 6 24 13 24 20 C24 13 27 6 31 9 C35 12 32 20 24 20 Z"/></svg></span>
+              <span data-i18n="navRegistry">Liste de mariage</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
