@@ -529,7 +529,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .hero h2{font-family:"Great Vibes",cursive;font-weight:400}
 .env-interior img{width:100%;height:100%;object-fit:cover;opacity:.92}
 .letter{background:var(--ivory);border:1px solid var(--sauternes);outline:4px double rgba(191,155,85,.55);outline-offset:-10px;box-shadow:none}
-.l-engraving{width:78%;max-height:38%;object-fit:cover;display:block;margin:4% auto 0;mix-blend-mode:multiply}
+.l-engraving{width:92%;max-height:42%;object-fit:contain;display:block;margin:3% auto 0;mix-blend-mode:multiply}
 .l-script{color:var(--bordeaux)}
 .env-skip,.f-replay{background:none;border:0;border-bottom:1px solid var(--sauternes);color:inherit;cursor:pointer;font:inherit;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-top:14px;padding:6px 2px}
 .timeline.itinerary{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;align-items:start}
