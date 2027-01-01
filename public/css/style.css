@@ -495,21 +495,21 @@ button:disabled{opacity:.65;cursor:wait}
       #explorer{padding-top:14px}
       .explore-row{display:flex;justify-content:center;gap:clamp(20px,7vw,64px);flex-wrap:wrap;text-align:center}
       .explore-item{display:flex;flex-direction:column;align-items:center;gap:13px;color:var(--ink-soft);text-decoration:none;font-size:.84rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;-webkit-tap-highlight-color:transparent}
-      .explore-icon{position:relative;display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;border:2px solid rgba(201,169,97,.9);outline:1px solid rgba(201,169,97,.45);outline-offset:5px;color:#fff8ea;background:radial-gradient(circle at 32% 26%,#a63a4a 0%,#7a1f2b 52%,#5e2129 100%);box-shadow:0 16px 34px rgba(94,33,41,.34),inset 0 2px 8px rgba(255,248,234,.35),inset 0 -10px 18px rgba(0,0,0,.28);transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s ease}
-      .explore-icon::after{content:"";position:absolute;inset:7px;border-radius:50%;border:1px dashed rgba(243,217,139,.55);pointer-events:none}
-      .explore-icon svg{width:58px;height:58px;filter:drop-shadow(0 3px 5px rgba(0,0,0,.30));transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+      .explore-icon{display:flex;align-items:center;justify-content:center;width:104px;height:104px;background:transparent;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+      
+      .explore-icon svg{width:92px;height:92px;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
       .explore-icon .ex-spark{transform-origin:center;transition:transform .3s ease}
-      .explore-item:hover .explore-icon,.explore-item:focus-visible .explore-icon{transform:translateY(-6px) scale(1.05);box-shadow:0 24px 44px rgba(94,33,41,.42),0 0 0 6px rgba(201,169,97,.16),inset 0 2px 8px rgba(255,248,234,.4),inset 0 -10px 18px rgba(0,0,0,.28)}
-      .explore-item:hover .explore-icon svg,.explore-item:focus-visible .explore-icon svg{transform:scale(1.08) rotate(-2deg)}
+      .explore-item:hover .explore-icon,.explore-item:focus-visible .explore-icon{transform:translateY(-6px)}
+      .explore-item:hover .explore-icon,.explore-item:focus-visible .explore-icon{transform:translateY(-6px)}
       .explore-item:hover .ex-spark,.explore-item:focus-visible .ex-spark{transform:scale(1.35)}
-      .explore-item:active .explore-icon{transform:translateY(-2px) scale(.97)}
-      @media(max-width:640px){.explore-icon{width:84px;height:84px}.explore-icon svg{width:50px;height:50px}}
+      .explore-item:active .explore-icon{display:flex;align-items:center;justify-content:center;width:104px;height:104px;background:transparent;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+      @media(max-width:640px){.explore-icon{display:flex;align-items:center;justify-content:center;width:104px;height:104px;background:transparent;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}.explore-icon svg{width:92px;height:92px;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}}
 
       /* Schedule sketch cards */
       .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:980px}
       .timeline::before{display:none}
-      .t-item{padding:0 0 24px;background:var(--surface,#fffdf8);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:center;box-shadow:0 14px 34px rgba(13,20,36,.10)}
-      .t-sketch img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+      .t-item{padding:8px 6px 24px;background:transparent;border:none;text-align:center;box-shadow:none}
+      .t-sketch img{width:min(230px,72vw);height:auto;margin:0 auto;display:block}
       .t-item .t-when{margin-top:18px}
       .t-item h4{margin-top:12px;padding:0 16px}
       .t-item p{padding:0 20px}
