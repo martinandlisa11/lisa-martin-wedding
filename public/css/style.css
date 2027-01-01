@@ -514,3 +514,45 @@ button:disabled{opacity:.65;cursor:wait}
       .t-item h4{margin-top:12px;padding:0 16px}
       .t-item p{padding:0 20px}
       @media (max-width:760px){.timeline{grid-template-columns:1fr;max-width:440px}}
+
+/* ===== A Love Letter to Paris — elevation layer ===== */
+:root{--ivory:#F8F3E8;--champagne:#E7D7B5;--sauternes:#BF9B55;--burgundy:#792E43;--bordeaux:#461C29;--navy:#111827}
+body{background:var(--ivory);color:#2b2118;font-size:18px;line-height:1.65}
+section{padding:clamp(64px,9vw,120px) 0}
+.section-soft{background:linear-gradient(180deg,#f3ead8,var(--ivory))}
+.title{font-family:"Cormorant Garamond","Noto Serif SC",serif;font-weight:500;letter-spacing:.01em;color:var(--bordeaux)}
+.kicker{letter-spacing:.32em;text-transform:uppercase;color:var(--burgundy);font-size:.78rem}
+.lead{max-width:42rem;margin-inline:auto;font-size:1.12rem}
+.btn{border-radius:2px;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;box-shadow:none}
+.btn-gold{background:var(--bordeaux);color:var(--ivory);border:1px solid var(--sauternes)}
+.nav{background:rgba(248,243,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(191,155,85,.45);box-shadow:none}
+.hero h2{font-family:"Great Vibes",cursive;font-weight:400}
+.env-interior img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.letter{background:var(--ivory);border:1px solid var(--sauternes);outline:4px double rgba(191,155,85,.55);outline-offset:-10px;box-shadow:none}
+.l-engraving{width:78%;max-height:38%;object-fit:cover;display:block;margin:4% auto 0;mix-blend-mode:multiply}
+.l-script{color:var(--bordeaux)}
+.env-skip,.f-replay{background:none;border:0;border-bottom:1px solid var(--sauternes);color:inherit;cursor:pointer;font:inherit;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-top:14px;padding:6px 2px}
+.timeline.itinerary{display:grid;grid-template-columns:repeat(5,1fr);gap:28px;align-items:start}
+.timeline.itinerary .t-item{background:transparent;border:0;border-top:1px solid rgba(191,155,85,.6);border-radius:0;box-shadow:none;padding:22px 6px;text-align:center}
+.t-sketch img{width:100%;aspect-ratio:4/3;object-fit:cover;mix-blend-mode:multiply}
+.t-when{letter-spacing:.22em;text-transform:uppercase;color:var(--burgundy);font-size:.78rem;margin-top:14px}
+.dc-card,.cd-box,.rsvp-form,.gift-panel{border-radius:2px;box-shadow:none;border:1px solid rgba(191,155,85,.55);background:rgba(255,252,245,.72)}
+.swatch i{border-radius:0;border:1px solid rgba(70,28,41,.25)}
+.faq-list{max-width:46rem;margin:36px auto;text-align:left}
+.faq-list details{border-top:1px solid rgba(191,155,85,.6);padding:18px 4px}
+.faq-list summary{cursor:pointer;font-family:"Cormorant Garamond","Noto Serif SC",serif;font-size:1.35rem;color:var(--bordeaux)}
+.faq-list p{margin:10px 0 4px}
+.gift-options{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px 0}
+.gift-opt{background:transparent;border:1px solid var(--sauternes);color:var(--bordeaux);padding:14px 26px;border-radius:2px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;font:inherit;font-size:.85rem}
+.gift-opt.active{background:var(--bordeaux);color:var(--ivory)}
+.chapter{font-family:"Cormorant Garamond","Noto Serif SC",serif;font-style:italic;font-weight:500;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--bordeaux);text-align:center;margin:70px 0 26px}
+.story-grid figure img,.gallery img{border-radius:2px;box-shadow:none}
+.story-grid:nth-of-type(odd) figure{transform:translateY(18px)}
+.paris-ny{display:flex;align-items:center;gap:14px;justify-content:center;margin:60px auto 0;max-width:560px;letter-spacing:.28em;text-transform:uppercase;font-size:.75rem;color:var(--burgundy)}
+.paris-ny svg{flex:1}
+.f-mono{font-family:"Cormorant Garamond",serif;font-size:2rem;letter-spacing:.18em;color:var(--sauternes);margin-bottom:10px}
+footer{background:var(--navy);color:var(--champagne)}
+footer .f-script{color:var(--ivory)}
+.explore-icon svg{filter:none}
+@media(max-width:900px){.timeline.itinerary{grid-template-columns:1fr;max-width:26rem;margin-inline:auto}body{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

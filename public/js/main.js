@@ -5,12 +5,12 @@
         /* ----- Langues : français / English ----- */
         var STR = {
           fr: {
-            docTitle: "Mariage Lisa & Martin — 8 octobre 2027, Paris",
-            giftKicker: "Lisa & Martin · 8 octobre 2027",
+            docTitle: "Mariage Lisa & Martin — 10 septembre 2027, Paris",
+            giftKicker: "Lisa & Martin · 10 septembre 2027",
             rsvpDeadline: "Merci de nous répondre avant le <strong>1<sup>er</sup> septembre 2027</strong>.",
             guestDear: "Chère",
             copied: "Réponse copiée ✓",
-            rsvpHead: "RSVP — Mariage de Lisa & Martin (8 octobre 2027, Paris)",
+            rsvpHead: "RSVP — Mariage de Lisa & Martin (10 septembre 2027, Paris)",
             lblName: "Nom et prénom : ",
             lblPresence: "Présence : ",
             lblPlus: "Accompagnant : ",
@@ -19,17 +19,17 @@
             lblMsg: "Message : ",
             icsSummary: "Mariage de Lisa & Martin",
             icsLocation: "Ritz Paris, 15 place Vendôme, Paris 1er",
-            icsDesc: "Mariage de Lisa Yang et Martin Chalain au Ritz Paris : cérémonie à 17h, cocktail à 18h, dîner à 19h30.",
+            icsDesc: "Mariage de Lisa Yang et Martin Chalain au Ritz Paris : accueil à 16h30, vœux à 17h, toast à 18h, dîner à 19h30.",
             envHintOpen: "Faites défiler pour découvrir le site",
             openBtnDone: "Découvrir le site"
           },
           en: {
-            docTitle: "Lisa & Martin's Wedding — October 8, 2027, Paris",
-            giftKicker: "Lisa & Martin · October 8, 2027",
+            docTitle: "Lisa & Martin's Wedding — September 10, 2027, Paris",
+            giftKicker: "Lisa & Martin · September 10, 2027",
             rsvpDeadline: "Please reply by <strong>September 1, 2027</strong>.",
             guestDear: "Dear",
             copied: "Reply copied ✓",
-            rsvpHead: "RSVP — Lisa & Martin's Wedding (October 8, 2027, Paris)",
+            rsvpHead: "RSVP — Lisa & Martin's Wedding (September 10, 2027, Paris)",
             lblName: "Full name: ",
             lblPresence: "Attending: ",
             lblPlus: "Guest: ",
@@ -38,7 +38,7 @@
             lblMsg: "Message: ",
             icsSummary: "Lisa & Martin's Wedding",
             icsLocation: "Ritz Paris, Paris",
-            icsDesc: "Wedding of Lisa Yang and Martin Chalain at the Ritz Paris: ceremony at 5:00 p.m., drinks at 6:00 p.m., dinner at 7:30 p.m.",
+            icsDesc: "Wedding of Lisa Yang and Martin Chalain at the Ritz Paris: welcome from 4:30 p.m., vows at 5:00 p.m., toast at 6:00 p.m., dinner at 7:30 p.m.",
             navAria: "Site navigation",
             navDay: "The Big Day",
             navStory: "Our Story",
@@ -49,13 +49,13 @@
             envOpenAria: "Open the envelope",
             envFor: "You have received an invitation",
             letterMarry: "Are getting married",
-            letterDate: "Friday, October 8, 2027",
+            letterDate: "Friday, September 10, 2027",
             openBtn: "Open the invitation",
             envHint: "Tap the envelope to reveal the date",
             envHintOpen: "Scroll down to discover the site",
             openBtnDone: "Discover the site",
             heroSave: "Save the Date",
-            heroDate: "Friday, October 8, 2027",
+            heroDate: "Friday, September 10, 2027",
             heroPlace: "Ritz Paris",
             heroDiscover: "Discover the Big Day",
             calHero: "Add to my calendar",
@@ -65,15 +65,15 @@
             envCdTitle: "The countdown is on!",
             envMonths: "Months",
             cdTitle: "The Countdown",
-            cdLead: "On Friday, October 8, 2027, we will exchange our vows before our families and our friends, at the Ritz Paris. Here is how long we still have to wait:",
+            cdLead: "On Friday, September 10, 2027, we will exchange our vows before our families and our friends, at the Ritz Paris. Here is how long we still have to wait:",
             cdDays: "Days",
             cdHours: "Hours",
             cdMins: "Minutes",
             cdSecs: "Seconds",
             cdDone: "The big day is here!",
-            progKicker: "Friday, October 8, 2027 · Paris",
-            progTitle: "The Day's Schedule",
-            progLead: "We will welcome you from 4:30 p.m. The ceremony will begin at 5:00 p.m., followed by drinks at 6:00 p.m. and dinner at 7:30 p.m.",
+            progKicker: "Friday, September 10, 2027 · Paris",
+            progTitle: "A Love Letter to Paris",
+            progLead: "An intimate Parisian evening, imagined as a love letter — with a few pages still kept secret.",
             navVenue: "The Venue",
             navDress: "Dress Code",
             venueKicker: "The Venue · Place Vendôme",
@@ -90,21 +90,21 @@
             vs1: "Founded by César Ritz",
             vs2: "Place Vendôme, Paris 1st",
             vs3: "One day, one venue",
-            t1When: "5:00 p.m. · Ceremony",
-            t1Title: "The Ceremony",
-            t1Text: "Guests are welcome from 4:30 p.m. At 5:00 p.m., we will exchange our vows, surrounded by everyone we love.",
+            t1When: "5:00 p.m.",
+            t1Title: "The Vows",
+            t1Text: "An intimate moment surrounded by those we love most.",
             altT1: "The Ritz Paris",
             mapLink: "See the Ritz on the map →",
-            t2When: "6:00 p.m. · Drinks",
-            t2Title: "Drinks Reception",
-            t2Text: "From 6:00 p.m., we will raise a glass together: champagne, group photos and reunions before dinner.",
+            t2When: "6:00 p.m.",
+            t2Title: "A Toast to Love",
+            t2Text: "Champagne, conversation and a moment to savor together.",
             altT2: "The Ritz Paris",
-            t3When: "7:30 p.m. · Dinner",
-            t3Title: "Dinner",
-            t3Text: "At 7:30 p.m., we will gather for dinner.",
+            t3When: "7:30 p.m.",
+            t3Title: "An Evening to Remember",
+            t3Text: "A celebration of French gastronomy, fine wine and wonderful company.",
             altT3: "The Ritz Paris, set for dinner",
             dcKicker: "Dress Code",
-            dcTitle: "Evening Dress — Formal",
+            dcTitle: "The Art of Dressing for the Evening",
             dcLead: "For this evening at the Ritz, we invite you to dress formally and elegantly: long gowns and dark suits, in the spirit of a grand Parisian evening.",
             dcWomenTag: "For Her",
             dcWomenTitle: "Long Evening Gown",
@@ -215,13 +215,13 @@
             infosKicker: "Everything you need to know",
             infosTitle: "Good to Know",
             i1Title: "When?",
-            i1Text: "Friday, October 8, 2027.<br />Ceremony at 5:00 p.m. at the Ritz Paris.",
+            i1Text: "Friday, September 10, 2027.<br />Ceremony at 5:00 p.m. at the Ritz Paris.",
             i2Title: "Where?",
             i2Text: "Ritz Paris,<br />15 Place Vendôme, Paris 1st arrondissement.<br />Ceremony, drinks and dinner will all take place on site.",
             i3Title: "What next?",
             i3Text: "Keep an eye on this page: directions, the gift list and answers to your questions will be added as the preparations unfold.",
             infosCalText: "So that you don't miss a thing on the big day, add the date to your calendar now:",
-            calBtn: "Add October 8, 2027 to my calendar",
+            calBtn: "Add September 10, 2027 to my calendar",
             rsvpKicker: "Please reply",
             rsvpTitle: "Will You Join Us?",
             rsvpLead: "Tell us whether you will be able to share this day with us by completing the form below.",
@@ -249,7 +249,7 @@
             giftTitle: "Gift List",
             giftText: "Your presence is the greatest gift. If you would still like to treat us, we have prepared a registry on Zola.",
             giftBtn: "View our registry", giftWero: "If you prefer, you can also give us a gift in euros via Wero by scanning this code:", giftWeroHint: "On your phone: tap the code to save it, then scan it from your banking app.", giftVenmo: "And for a gift in dollars, via Venmo:", giftVenmoHint: "On your phone: tap the code to open Venmo directly.",
-            fDate: "October 8, 2027 · Paris",
+            fDate: "September 10, 2027 · Paris",
             fNote: "We can't wait to celebrate this day with you.",
             lbAria: "Enlarged photo",
             lbImgAlt: "Enlarged photo of Lisa and Martin",
@@ -258,12 +258,12 @@
             lbNext: "Next photo"
           },
           zh: {
-            docTitle: "Lisa 和 Martin 的婚礼 — 2027年10月8日，巴黎",
-            giftKicker: "Lisa 和 Martin · 2027年10月8日",
+            docTitle: "Lisa 和 Martin 的婚礼 — 2027年9月10日，巴黎",
+            giftKicker: "Lisa 和 Martin · 2027年9月10日",
             rsvpDeadline: "请于<strong>2027年9月1日</strong>之前回复。",
             guestDear: "亲爱的",
             copied: "回复已复制 ✓",
-            rsvpHead: "RSVP — Lisa 和 Martin 的婚礼（2027年10月8日，巴黎）",
+            rsvpHead: "RSVP — Lisa 和 Martin 的婚礼（2027年9月10日，巴黎）",
             lblName: "姓名：",
             lblPresence: "是否出席：",
             lblPlus: "同行安排：",
@@ -272,7 +272,7 @@
             lblMsg: "留言：",
             icsSummary: "Lisa 和 Martin 的婚礼",
             icsLocation: "巴黎丽思酒店，巴黎",
-            icsDesc: "Lisa Yang 和 Martin Chalain 的婚礼，在巴黎丽思酒店：下午5点举行仪式，6点鸡尾酒会，7点半晚宴。",
+            icsDesc: "Lisa Yang 和 Martin Chalain 的婚礼，在巴黎丽思酒店：下午4点半迎宾，5点誓言，6点举杯，7点半晚宴。",
             envHintOpen: "向下滚动即可查看网站",
             openBtnDone: "查看网站",
             navAria: "网站导航",
@@ -285,11 +285,11 @@
             envOpenAria: "打开信封",
             envFor: "您收到了一份邀请",
             letterMarry: "即将结婚",
-            letterDate: "2027年10月8日，星期五",
+            letterDate: "2027年9月10日，星期五",
             openBtn: "打开邀请函",
             envHint: "点击信封即可看到日期",
             heroSave: "请记住这一天",
-            heroDate: "2027年10月8日，星期五",
+            heroDate: "2027年9月10日，星期五",
             heroPlace: "巴黎丽思酒店",
             heroDiscover: "查看婚礼当天的安排",
             calHero: "添加到我的日历",
@@ -299,15 +299,15 @@
             envCdTitle: "倒计时开始啦！",
             envMonths: "个月",
             cdTitle: "倒计时",
-            cdLead: "2027年10月8日星期五，我们将在巴黎丽思酒店，在家人和朋友面前交换誓言。距离那一天还有：",
+            cdLead: "2027年9月10日星期五，我们将在巴黎丽思酒店，在家人和朋友面前交换誓言。距离那一天还有：",
             cdDays: "天",
             cdHours: "小时",
             cdMins: "分钟",
             cdSecs: "秒",
             cdDone: "大喜之日到了！",
-            progKicker: "2027年10月8日星期五 · 巴黎",
-            progTitle: "婚礼当天的安排",
-            progLead: "下午4点半开始迎宾，5点举行仪式，6点鸡尾酒会，7点半晚宴。",
+            progKicker: "2027年9月10日星期五 · 巴黎",
+            progTitle: "致巴黎的一封情书",
+            progLead: "一个亲密的巴黎之夜，如一封情书——其中几页仍为你们保留着秘密。",
             navVenue: "场地",
             navDress: "着装要求",
             venueKicker: "场地 · 旺多姆广场",
@@ -324,21 +324,21 @@
             vs1: "由 César Ritz 创办",
             vs2: "巴黎第一区旺多姆广场",
             vs3: "一天，一个地方",
-            t1When: "下午5点 · 仪式",
-            t1Title: "仪式",
-            t1Text: "宾客可从下午4点半开始入场。下午5点，我们将交换誓言，有我们最爱的人陪伴在身边。",
+            t1When: "下午5点",
+            t1Title: "誓言",
+            t1Text: "在我们最爱的人陪伴下，度过一个亲密的时刻。",
             altT1: "巴黎丽思酒店",
             mapLink: "在地图上查看丽思酒店 →",
-            t2When: "下午6点 · 鸡尾酒会",
-            t2Title: "鸡尾酒会",
-            t2Text: "从下午6点开始，我们将一起举杯庆祝：香槟、合影，以及晚宴前的相聚。",
+            t2When: "下午6点",
+            t2Title: "为爱举杯",
+            t2Text: "香槟、交谈，一起细细品味这一刻。",
             altT2: "巴黎丽思酒店",
-            t3When: "晚上7点半 · 晚宴",
-            t3Title: "晚宴",
-            t3Text: "晚上7点半，我们将一起享用晚宴。",
+            t3When: "晚上7点半",
+            t3Title: "难忘之夜",
+            t3Text: "一场庆祝法国美食、佳酿与美好陪伴的盛宴。",
             altT3: "巴黎丽思酒店，已布置好准备晚宴",
             dcKicker: "着装要求",
-            dcTitle: "晚装 — 正式着装",
+            dcTitle: "晚宴着装的艺术",
             dcLead: "为了在丽思酒店的这个夜晚，请大家穿着正式而优雅：长晚礼服和深色西装，如同一场巴黎盛大晚会。",
             dcWomenTag: "女士",
             dcWomenTitle: "长款晚礼服",
@@ -449,13 +449,13 @@
             infosKicker: "您需要知道的",
             infosTitle: "实用信息",
             i1Title: "什么时候？",
-            i1Text: "2027年10月8日，星期五。<br />下午5点在巴黎丽思酒店举行仪式。",
+            i1Text: "2027年9月10日，星期五。<br />下午5点在巴黎丽思酒店举行仪式。",
             i2Title: "在哪里？",
             i2Text: "巴黎丽思酒店，<br />巴黎第一区旺多姆广场15号。<br />仪式、鸡尾酒会和晚宴都会在那里举行。",
             i3Title: "接下来呢？",
             i3Text: "记得回来查看这一页：如何前往、礼物清单和您的问题的答案，都会在筹备期间陆续添加在这里。",
             infosCalText: "为了不错过这个大日子，现在就把日期添加到您的日历中吧：",
-            calBtn: "将2027年10月8日添加到我的日历",
+            calBtn: "将2027年9月10日添加到我的日历",
             rsvpKicker: "请回复",
             rsvpTitle: "您会来和我们一起庆祝吗？",
             rsvpLead: "填写以下表格，告诉我们您是否能来和我们一起庆祝。",
@@ -483,7 +483,7 @@
             giftTitle: "结婚礼物清单",
             giftText: "您的出席就是最好的礼物。如果您想送礼物，我们在 Zola 准备了一份礼物清单。",
             giftBtn: "查看礼物清单", giftWero: "如果您愿意，也可以通过扫描此二维码，使用 Wero 以欧元赠送礼物：", giftWeroHint: "使用手机时：点击二维码保存，然后在您的银行应用中扫描它。", giftVenmo: "如需以美元赠送礼物，可以使用 Venmo：", giftVenmoHint: "手机上：点击二维码即可直接打开 Venmo。",
-            fDate: "2027年10月8日 · 巴黎",
+            fDate: "2027年9月10日 · 巴黎",
             fNote: "我们真的很期待和您一起庆祝这一天。",
             lbAria: "放大后的照片",
             lbImgAlt: "放大后的 Lisa 和 Martin 的照片",
@@ -493,6 +493,9 @@
           }
         };
         var savedLang = '';
+
+        Object.assign(STR.en,{envSkip:"Skip the invitation",envReplay:"Replay the invitation",t0When:"4:30 p.m.",t0Title:"Welcome",t0Text:"A warm welcome in the heart of Paris.",t4When:"After dark",t4Title:"The Night Is Still Young",t4Text:"More to come for those who wish to continue the celebration.",faqKicker:"Your concierge",faq1Q:"When and where do we meet?",faq1A:"Friday, September 10, 2027 at the Ritz Paris. Welcome from 4:30 p.m., vows at 5:00 p.m.",faq2Q:"What should I wear?",faq2A:"Formal evening dress: a long gown or elegant cocktail dress for her, a dark suit and tie for him. Please avoid white and ivory, reserved for the bride.",faq3Q:"When should I reply by?",faq3A:"Please reply by September 1, 2027, using the form above and your personal link.",faq4Q:"May I bring a guest?",faq4A:"Your personal invitation indicates whether a guest is included; the RSVP form adapts automatically.",faq5Q:"What about dietary restrictions?",faq5A:"Please note them in the RSVP form and we will pass them on with care.",faq6Q:"Would you like a gift?",faq6A:"Your presence is the greatest gift. If you would like to treat us, our registry is on the Gift Registry page.",calBtn:"Add September 10, 2027 to my calendar",chap1:"Chapter I · It Began in Paris",chap2:"Chapter II · Falling in Love",chap3:"Chapter III · Across the Atlantic",chap4:"Chapter IV · The Proposal",chap5:"Chapter V · Our Next Chapter",chap5Text:"September 10, 2027, in Paris, with you.",giftOptZola:"Zola registry"});
+        Object.assign(STR.zh,{envSkip:"跳过邀请函",envReplay:"重看邀请函",t0When:"下午4点半",t0Title:"欢迎",t0Text:"在巴黎的心脏，温暖地迎接您。",t4When:"夜幕降临后",t4Title:"夜还年轻",t4Text:"为愿意继续庆祝的宾客，还准备了更多惊喜。",faqKicker:"您的礼宾服务",faq1Q:"我们何时何地相聚？",faq1A:"2027年9月10日星期五，巴黎丽思酒店。下午4点半迎宾，5点交换誓言。",faq2Q:"我应该穿什么？",faq2A:"正式晚装：女士长礼服或优雅鸡尾酒裙，男士深色西装配领带。请避免白色和象牙色，那是新娘的颜色。",faq3Q:"我需要在何时之前回复？",faq3A:"请于2027年9月1日之前，通过上方表格和您的专属链接回复。",faq4Q:"我可以带一位宾客吗？",faq4A:"您的专属邀请函会注明是否包含陪同宾客；回复表格会自动适应。",faq5Q:"饮食限制怎么办？",faq5A:"请在回复表格中注明，我们会悉心转达。",faq6Q:"你们希望收到礼物吗？",faq6A:"您的出席就是最好的礼物。如果您想送礼物，我们的清单在礼物清单页面。",calBtn:"将2027年9月10日添加到我的日历",chap1:"第一章 · 始于巴黎",chap2:"第二章 · 坠入爱河",chap3:"第三章 · 跨越大西洋",chap4:"第四章 · 求婚",chap5:"第五章 · 我们的下一章",chap5Text:"2027年9月10日，在巴黎，与您一起。",giftOptZola:"Zola 礼物清单"});
         try { savedLang = localStorage.getItem('mlWeddingLanguage') || ''; if (savedLang === 'yue') savedLang = 'zh'; } catch (e) {}
         var lang = (savedLang && STR[savedLang]) ? savedLang : 'fr';
         var langSwitcher = document.getElementById('langSwitcher');
@@ -578,7 +581,7 @@
         var letterEl = envelope ? envelope.querySelector('.letter') : null;
         var hintEl = overlay ? overlay.querySelector('.env-hint') : null;
         var invitationAlreadyOpened = false;
-        try { invitationAlreadyOpened = sessionStorage.getItem('mlWeddingEnvelopeOpened') === 'yes'; } catch (e) {}
+        try { invitationAlreadyOpened = (localStorage.getItem('mlWeddingEnvelopeSeen') === 'yes' || sessionStorage.getItem('mlWeddingEnvelopeOpened') === 'yes') && sessionStorage.getItem('mlWeddingReplay') !== 'yes'; sessionStorage.removeItem('mlWeddingReplay'); } catch (e) {}
         if (invitationAlreadyOpened && overlay) {
           overlay.classList.add('gone');
           document.body.classList.remove('locked');
@@ -616,7 +619,7 @@
         }
         function dismissEnvelope(){
           if(!dismissArmed) return; dismissArmed = false;
-          try { sessionStorage.setItem('mlWeddingEnvelopeOpened', 'yes'); } catch (e) {}
+          try { sessionStorage.setItem('mlWeddingEnvelopeOpened', 'yes'); localStorage.setItem('mlWeddingEnvelopeSeen','yes'); } catch (e) {}
           window.removeEventListener('wheel', dismissEnvelope);
           window.removeEventListener('touchmove', dismissEnvelope);
           overlay.removeEventListener('click', dismissEnvelope);
@@ -660,8 +663,14 @@
             if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openInvitation(); }
           });
         }
+
+        var envSkip=document.getElementById('envSkip');
+        if(envSkip&&overlay){envSkip.addEventListener('click',function(e){e.stopPropagation();dismissArmed=true;dismissEnvelope();});}
+        var envReplay=document.getElementById('envReplay');
+        if(envReplay){envReplay.addEventListener('click',function(){try{sessionStorage.setItem('mlWeddingReplay','yes');sessionStorage.removeItem('mlWeddingEnvelopeOpened');}catch(e){} if(overlay){window.scrollTo(0,0);location.reload();}else{location.href='index.html';}});}
+        document.querySelectorAll('.gift-opt').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.gift-reveal').forEach(function(r){r.hidden=r.id!=='gift-'+b.getAttribute('data-gift');});document.querySelectorAll('.gift-opt').forEach(function(x){x.classList.toggle('active',x===b);});});});
         /* ----- Compte à rebours ----- */
-        var target = new Date('2027-10-08T00:00:00+02:00').getTime();
+        var target = new Date('2027-09-10T17:00:00+02:00').getTime();
         var dEl = document.getElementById('cd-days'),
             hEl = document.getElementById('cd-hours'),
             mEl = document.getElementById('cd-mins'),
@@ -693,7 +702,7 @@
           var ids=['env-cd-months','env-cd-days','env-cd-hours','env-cd-mins','env-cd-secs'];
           var els=ids.map(function(id){return document.getElementById(id);});
           if(els.indexOf(null)!==-1) return;
-          var end=new Date('2027-10-08T17:00:00+02:00');
+          var end=new Date('2027-09-10T17:00:00+02:00');
           function tickEnv(){
             var now=new Date(); if(now>=end){els.forEach(function(e){e.textContent='0';});return;}
             var months=(end.getFullYear()-now.getFullYear())*12+(end.getMonth()-now.getMonth());
@@ -714,10 +723,10 @@
             'VERSION:2.0',
             'PRODID:-//Mariage Lisa et Martin//FR',
             'BEGIN:VEVENT',
-            'UID:mariage-martin-lisa-20271008@martin-et-lisa',
+            'UID:mariage-martin-lisa-20270910@martin-et-lisa',
             'DTSTAMP:20261210T120000Z',
-            'DTSTART;VALUE=DATE:20271008',
-            'DTEND;VALUE=DATE:20271009',
+            'DTSTART;VALUE=DATE:20270910',
+            'DTEND;VALUE=DATE:20270911',
             'SUMMARY:' + STR[lang].icsSummary,
             'LOCATION:' + STR[lang].icsLocation.replace(/,/g, '\\,'),
             'DESCRIPTION:' + STR[lang].icsDesc,
@@ -728,14 +737,14 @@
           var url = URL.createObjectURL(blob);
           var a = document.createElement('a');
           a.href = url;
-          a.download = 'mariage-martin-lisa-2027-10-08.ics';
+          a.download = 'mariage-martin-lisa-2027-09-10.ics';
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
           setTimeout(function(){ URL.revokeObjectURL(url); }, 2000);
         }
         var calBtn = document.getElementById('calBtn');
-        if (calBtn) calBtn.addEventListener('click', downloadIcs);
+        if (calBtn) calBtn.addEventListener('click', downloadIcs); var faqCalBtn=document.getElementById('faqCalBtn'); if(faqCalBtn) faqCalBtn.addEventListener('click',downloadIcs);
 
         /* ----- Lightbox galerie ----- */
         var galleryBtns = Array.prototype.slice.call(document.querySelectorAll('#gallery button'));

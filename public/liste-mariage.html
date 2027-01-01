@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Lisa & Martin — 8 octobre 2027, Paris" />
+    <meta property="og:title" content="Lisa & Martin — 10 septembre 2027, Paris" />
     <meta property="og:description" content="Nous avons hâte de célébrer ce jour avec vous." />
-    <meta name="theme-color" content="#f6f1e7" />
+    <meta name="theme-color" content="#F8F3E8" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Mariage Lisa &amp; Martin — 8 octobre 2027, Paris</title>
-    <meta name="description" content="Lisa Yang & Martin Chalain se marient — vendredi 8 octobre 2027 au Ritz Paris, place Vendôme." />
+    <title>Mariage Lisa &amp; Martin — 10 septembre 2027, Paris</title>
+    <meta name="description" content="Lisa Yang & Martin Chalain se marient — vendredi 10 septembre 2027 au Ritz Paris, place Vendôme." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -37,38 +37,29 @@
     <main>
       <section id="liste-mariage">
         <div class="wrap">
-          <div class="kicker" data-i18n="giftKicker">Lisa &amp; Martin · 8 octobre 2027</div>
+          <div class="kicker" data-i18n="giftKicker">Lisa &amp; Martin · 10 septembre 2027</div>
           <h3 class="title" data-i18n="giftTitle">Liste de mariage</h3>
           <p class="lead" data-i18n="giftText">Votre présence est le plus beau des cadeaux. Si vous souhaitez nous gâter, nous avons préparé une liste de mariage.</p>
-          <div class="gift-note gift-panel">
-            <a class="btn btn-ghost" id="registryLink" href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="giftBtn">Découvrir notre liste</a>
-            <p class="gift-wero" data-i18n="giftWero" style="margin-top:22px">Si vous préférez, vous pouvez aussi nous offrir un cadeau en euros via Wero, en scannant ce code :</p>
-            <a href="assets/images/wero-qr.svg" download="wero-lisa-martin.svg" aria-label="Code QR Wero"><img src="assets/images/wero-qr.svg" alt="Code QR Wero" style="width:200px;max-width:60vw;border-radius:12px;margin-top:6px" loading="lazy" /></a>
-            <p class="gift-wero-hint" data-i18n="giftWeroHint" style="font-size:.85em;opacity:.75;margin-top:8px">Sur téléphone : touchez le code pour l'enregistrer, puis scannez-le depuis l'application de votre banque.</p>
-            <p class="gift-venmo" data-i18n="giftVenmo" style="margin-top:26px">Et pour un cadeau en dollars, via Venmo :</p>
-            <a href="https://venmo.com/code?user_id=1536954491469824401&amp;created=1797866328.35431" target="_blank" rel="noopener noreferrer" aria-label="Venmo"><img src="assets/images/venmo-qr.svg" alt="Code QR Venmo" style="width:200px;max-width:60vw;border-radius:12px;margin-top:6px" loading="lazy" /></a>
-            <p class="gift-venmo-hint" data-i18n="giftVenmoHint" style="font-size:.85em;opacity:.75;margin-top:8px">Sur téléphone : touchez le code pour ouvrir Venmo directement.</p>
-          </div>
+          <div class="gift-options">
+<button class="gift-opt" type="button" data-gift="zola" data-i18n="giftOptZola">Liste Zola</button>
+<button class="gift-opt" type="button" data-gift="wero">Wero · €</button>
+<button class="gift-opt" type="button" data-gift="venmo">Venmo · $</button></div>
+<div class="gift-note gift-panel">
+<div class="gift-reveal" id="gift-zola" hidden><a class="btn btn-ghost" id="registryLink" href="https://www.zola.com/registry/martinandlisa2027" target="_blank" rel="noopener noreferrer" data-i18n="giftBtn">Découvrir notre liste</a></div>
+<div class="gift-reveal" id="gift-wero" hidden><p class="gift-wero" data-i18n="giftWero">Si vous préférez, vous pouvez aussi nous offrir un cadeau en euros via Wero, en scannant ce code :</p><a href="assets/images/wero-qr.svg" download="wero-lisa-martin.svg" aria-label="Code QR Wero"><img src="assets/images/wero-qr.svg" alt="Code QR Wero" style="width:200px;max-width:60vw;margin-top:6px" loading="lazy" /></a><p class="gift-wero-hint" data-i18n="giftWeroHint">Sur téléphone : touchez le code pour l'enregistrer, puis scannez-le depuis l'application de votre banque.</p></div>
+<div class="gift-reveal" id="gift-venmo" hidden><p class="gift-venmo" data-i18n="giftVenmo">Et pour un cadeau en dollars, via Venmo :</p><a href="https://venmo.com/code?user_id=1536954491469824401&amp;created=1797866328.35431" target="_blank" rel="noopener noreferrer" aria-label="Venmo"><img src="assets/images/venmo-qr.svg" alt="Code QR Venmo" style="width:200px;max-width:60vw;margin-top:6px" loading="lazy" /></a><p class="gift-venmo-hint" data-i18n="giftVenmoHint">Sur téléphone : touchez le code pour ouvrir Venmo directement.</p></div>
+</div>
         </div>
       </section>
     </main>
 
 
     <footer>
-      <svg width="44" height="54" viewBox="0 0 100 122" fill="none" stroke="#c9a961" stroke-width="3" stroke-linecap="round" aria-hidden="true" style="margin-bottom:12px">
-        <path d="M50 4 V14"/>
-        <path d="M50 14 L57 40"/>
-        <path d="M50 14 L43 40"/>
-        <path d="M40 58 H60"/>
-        <path d="M43 40 C41 62 37 88 28 114"/>
-        <path d="M57 40 C59 62 63 88 72 114"/>
-        <path d="M35 82 H65"/>
-        <path d="M28 114 C36 98 64 98 72 114"/>
-      </svg>
+      <div class="f-mono" aria-hidden="true">L <em>&amp;</em> M</div>
       <div class="f-script">Lisa &amp; Martin</div>
       
       <p class="f-note" data-i18n="fNote">Nous avons tellement hâte de célébrer ce jour avec vous.</p>
-          <div class="f-hashtag">#LisaMartinParis2027</div>
+          <div class="f-hashtag">#LisaMartinParis2027</div><button class="f-replay" id="envReplay" type="button" data-i18n="envReplay">Revoir l'invitation</button>
     </footer>
 
     <!-- ======== LIGHTBOX ======== -->
