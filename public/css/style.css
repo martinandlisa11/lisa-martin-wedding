@@ -498,3 +498,13 @@ button:disabled{opacity:.65;cursor:wait}
       .explore-icon{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;border:1px solid rgba(168,132,47,.55);color:#7a2e3a;background:var(--surface);box-shadow:0 8px 20px rgba(13,20,36,.08);transition:transform .25s ease,box-shadow .25s ease}
       .explore-icon svg{width:36px;height:36px}
       .explore-item:hover .explore-icon,.explore-item:focus-visible .explore-icon{transform:translateY(-3px);box-shadow:0 14px 28px rgba(13,20,36,.14)}
+
+      /* Schedule sketch cards */
+      .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:980px}
+      .timeline::before{display:none}
+      .t-item{padding:0 0 24px;background:var(--surface,#fffdf8);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:center;box-shadow:0 14px 34px rgba(13,20,36,.10)}
+      .t-sketch img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+      .t-item .t-when{margin-top:18px}
+      .t-item h4{margin-top:12px;padding:0 16px}
+      .t-item p{padding:0 20px}
+      @media (max-width:760px){.timeline{grid-template-columns:1fr;max-width:440px}}
