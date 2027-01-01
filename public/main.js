@@ -137,8 +137,8 @@
             st3Title: "An evening at the Opéra-Comique",
             st3Text: "Lisa invited Martin to an evening at the Opéra-Comique. One of our loveliest Parisian evenings.",
             st4Date: "May 2026 · Paris",
-            s
-            s
+            st4Title: "With Lisa's parents",
+            st4Text: "Drinks at the Hôtel de Crillon with Lisa's parents, visiting Paris.",
             st5Date: "May 2026 · Giverny",
             st5Title: "Monet's garden",
             st5Text: "A day in Giverny, at Monet's house and garden.",
@@ -371,8 +371,8 @@
             st3Title: "在喜歌剧院的一个夜晚",
             st3Text: "Lisa 邀请 Martin 去喜歌剧院参加晚会。那是我们最美好的巴黎夜晚之一。",
             st4Date: "2026年5月 · 巴黎",
-            s
-            s
+            st4Title: "和 Lisa 的父母在一起",
+            st4Text: "在克里雍酒店和来巴黎的 Lisa 父母一起喝一杯。",
             st5Date: "2026年5月 · 吉维尼",
             st5Title: "莫奈的花园",
             st5Text: "在吉维尼度过一天，参观莫奈的故居和花园。",
